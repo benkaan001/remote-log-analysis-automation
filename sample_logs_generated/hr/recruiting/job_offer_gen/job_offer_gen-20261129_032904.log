@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261129_032904
+----------------------
+20261129_032904 ## Passed Parameter Values:
+20261129_032904 DOMAIN: hr
+20261129_032904 SUB_DOMAIN: recruiting
+20261129_032904 USER_NAME: recruiter1
+20261129_032904 TABLE_NAME: job_offer_gen
+20261129_032904 EXEC_SCOPE: DEV
+
+20261129_032904 ## Derived Variable Values:
+20261129_032904 STARTTIME: 032904
+20261129_032904 LOGDATE: 20261129_032904
+20261129_032904 JOB=job_offer_gen
+
+20261129_032904 ###############################################################
+20261129_032904 ### RUNNING OFFER GEN SCRIPT
+20261129_032904 ###############################################################
+
+20261129_032904 ## Checking if script exists
+20261129_032904 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261129_032904 File exists...
+
+20261129_032904 ## Running script
+20261129_032904  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Recruiting report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261129_032917
+20261129_032917
+Execution Return Code: 8
+20261129_032917
+---------
+JOB ERROR
+---------
+Start Time: 032904, End Time: 032917

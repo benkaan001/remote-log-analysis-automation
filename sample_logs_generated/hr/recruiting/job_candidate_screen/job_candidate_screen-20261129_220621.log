@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261129_220621
+----------------------
+20261129_220621 ## Passed Parameter Values:
+20261129_220621 DOMAIN: hr
+20261129_220621 SUB_DOMAIN: recruiting
+20261129_220621 USER_NAME: payroll_admin
+20261129_220621 TABLE_NAME: job_candidate_screen
+20261129_220621 EXEC_SCOPE: PROD
+
+20261129_220621 ## Derived Variable Values:
+20261129_220621 STARTTIME: 220621
+20261129_220621 LOGDATE: 20261129_220621
+20261129_220621 JOB=job_candidate_screen
+
+20261129_220621 ###############################################################
+20261129_220621 ### RUNNING CANDIDATE SCREEN SCRIPT
+20261129_220621 ###############################################################
+
+20261129_220621 ## Checking if script exists
+20261129_220621 Script File: /scripts/hr/recruiting/job_candidate_screen/job_candidate_screen.sql
+20261129_220621 File exists...
+
+20261129_220621 ## Running script
+20261129_220621  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Recruiting aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261129_220630
+20261129_220630
+Execution Return Code: 2
+20261129_220630
+---------
+JOB ERROR
+---------
+Start Time: 220621, End Time: 220630

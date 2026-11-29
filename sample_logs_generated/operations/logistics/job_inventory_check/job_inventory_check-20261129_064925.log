@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261129_064925
+----------------------
+20261129_064925 ## Passed Parameter Values:
+20261129_064925 DOMAIN: operations
+20261129_064925 SUB_DOMAIN: logistics
+20261129_064925 USER_NAME: ops_user1
+20261129_064925 TABLE_NAME: job_inventory_check
+20261129_064925 EXEC_SCOPE: UAT
+
+20261129_064925 ## Derived Variable Values:
+20261129_064925 STARTTIME: 064925
+20261129_064925 LOGDATE: 20261129_064925
+20261129_064925 JOB=job_inventory_check
+
+20261129_064925 ###############################################################
+20261129_064925 ### RUNNING INVENTORY CHECK SCRIPT
+20261129_064925 ###############################################################
+
+20261129_064925 ## Checking if script exists
+20261129_064925 Script File: /scripts/operations/logistics/job_inventory_check/job_inventory_check.sql
+20261129_064925 File exists...
+
+20261129_064925 ## Running script
+20261129_064925  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Logistics generation failed: Invalid customer account.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261129_064954
+20261129_064954
+Execution Return Code: 1
+20261129_064954
+---------
+JOB ERROR
+---------
+Start Time: 064925, End Time: 064954

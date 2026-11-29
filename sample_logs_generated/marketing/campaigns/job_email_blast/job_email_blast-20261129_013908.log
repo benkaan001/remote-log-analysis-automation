@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261129_013908
+----------------------
+20261129_013908 ## Passed Parameter Values:
+20261129_013908 DOMAIN: marketing
+20261129_013908 SUB_DOMAIN: campaigns
+20261129_013908 USER_NAME: analyst1
+20261129_013908 TABLE_NAME: job_email_blast
+20261129_013908 EXEC_SCOPE: PROD
+
+20261129_013908 ## Derived Variable Values:
+20261129_013908 STARTTIME: 013908
+20261129_013908 LOGDATE: 20261129_013908
+20261129_013908 JOB=job_email_blast
+
+20261129_013908 ###############################################################
+20261129_013908 ### RUNNING EMAIL BLAST SCRIPT
+20261129_013908 ###############################################################
+
+20261129_013908 ## Checking if script exists
+20261129_013908 Script File: /scripts/marketing/campaigns/job_email_blast/job_email_blast.sql
+20261129_013908 File exists...
+
+20261129_013908 ## Running script
+20261129_013908  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: User segmentation failed: Invalid criteria specified.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261129_013933
+20261129_013933
+Execution Return Code: 1
+20261129_013933
+---------
+JOB ERROR
+---------
+Start Time: 013908, End Time: 013933

@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261129_203343
+----------------------
+20261129_203343 ## Passed Parameter Values:
+20261129_203343 DOMAIN: hr
+20261129_203343 SUB_DOMAIN: payroll
+20261129_203343 USER_NAME: payroll_admin
+20261129_203343 TABLE_NAME: job_salary_calc
+20261129_203343 EXEC_SCOPE: UAT
+
+20261129_203343 ## Derived Variable Values:
+20261129_203343 STARTTIME: 203343
+20261129_203343 LOGDATE: 20261129_203343
+20261129_203343 JOB=job_salary_calc
+
+20261129_203343 ###############################################################
+20261129_203343 ### RUNNING SALARY CALC SCRIPT
+20261129_203343 ###############################################################
+
+20261129_203343 ## Checking if script exists
+20261129_203343 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261129_203343 File exists...
+
+20261129_203343 ## Running script
+20261129_203343  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Payroll report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261129_203404
+20261129_203404
+Execution Return Code: 1
+20261129_203404
+---------
+JOB ERROR
+---------
+Start Time: 203343, End Time: 203404

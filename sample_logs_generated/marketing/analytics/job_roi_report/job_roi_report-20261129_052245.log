@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261129_052245
+----------------------
+20261129_052245 ## Passed Parameter Values:
+20261129_052245 DOMAIN: marketing
+20261129_052245 SUB_DOMAIN: analytics
+20261129_052245 USER_NAME: analyst1
+20261129_052245 TABLE_NAME: job_roi_report
+20261129_052245 EXEC_SCOPE: UAT
+
+20261129_052245 ## Derived Variable Values:
+20261129_052245 STARTTIME: 052245
+20261129_052245 LOGDATE: 20261129_052245
+20261129_052245 JOB=job_roi_report
+
+20261129_052245 ###############################################################
+20261129_052245 ### RUNNING ROI REPORT SCRIPT
+20261129_052245 ###############################################################
+
+20261129_052245 ## Checking if script exists
+20261129_052245 Script File: /scripts/marketing/analytics/job_roi_report/job_roi_report.sql
+20261129_052245 File exists...
+
+20261129_052245 ## Running script
+20261129_052245  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: ROI calculation failed: Revenue data unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261129_052257
+20261129_052257
+Execution Return Code: 4
+20261129_052257
+---------
+JOB ERROR
+---------
+Start Time: 052245, End Time: 052257

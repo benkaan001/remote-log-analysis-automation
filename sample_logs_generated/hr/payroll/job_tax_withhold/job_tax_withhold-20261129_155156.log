@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261129_155156
+----------------------
+20261129_155156 ## Passed Parameter Values:
+20261129_155156 DOMAIN: hr
+20261129_155156 SUB_DOMAIN: payroll
+20261129_155156 USER_NAME: hr_user1
+20261129_155156 TABLE_NAME: job_tax_withhold
+20261129_155156 EXEC_SCOPE: DEV
+
+20261129_155156 ## Derived Variable Values:
+20261129_155156 STARTTIME: 155156
+20261129_155156 LOGDATE: 20261129_155156
+20261129_155156 JOB=job_tax_withhold
+
+20261129_155156 ###############################################################
+20261129_155156 ### RUNNING TAX WITHHOLD SCRIPT
+20261129_155156 ###############################################################
+
+20261129_155156 ## Checking if script exists
+20261129_155156 Script File: /scripts/hr/payroll/job_tax_withhold/job_tax_withhold.sql
+20261129_155156 File exists...
+
+20261129_155156 ## Running script
+20261129_155156  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Non-critical data quality issue detected: Null values in optional fields.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261129_155255
+20261129_155255
+Execution Return Code: 1
+20261129_155255
+---------
+JOB ERROR
+---------
+Start Time: 155156, End Time: 155255

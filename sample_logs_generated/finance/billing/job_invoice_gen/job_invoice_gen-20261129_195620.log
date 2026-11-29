@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261129_195620
+----------------------
+20261129_195620 ## Passed Parameter Values:
+20261129_195620 DOMAIN: finance
+20261129_195620 SUB_DOMAIN: billing
+20261129_195620 USER_NAME: finance_user1
+20261129_195620 TABLE_NAME: job_invoice_gen
+20261129_195620 EXEC_SCOPE: DEV
+
+20261129_195620 ## Derived Variable Values:
+20261129_195620 STARTTIME: 195620
+20261129_195620 LOGDATE: 20261129_195620
+20261129_195620 JOB=job_invoice_gen
+
+20261129_195620 ###############################################################
+20261129_195620 ### RUNNING INVOICE GEN SCRIPT
+20261129_195620 ###############################################################
+
+20261129_195620 ## Checking if script exists
+20261129_195620 Script File: /scripts/finance/billing/job_invoice_gen/job_invoice_gen.sql
+20261129_195620 File exists...
+
+20261129_195620 ## Running script
+20261129_195620  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Severe data integrity issue detected.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261129_195640
+20261129_195640
+Execution Return Code: 8
+20261129_195640
+---------
+JOB ERROR
+---------
+Start Time: 195620, End Time: 195640

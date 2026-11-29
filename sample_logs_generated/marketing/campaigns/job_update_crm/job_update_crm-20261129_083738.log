@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261129_083738
+----------------------
+20261129_083738 ## Passed Parameter Values:
+20261129_083738 DOMAIN: marketing
+20261129_083738 SUB_DOMAIN: campaigns
+20261129_083738 USER_NAME: analyst1
+20261129_083738 TABLE_NAME: job_update_crm
+20261129_083738 EXEC_SCOPE: TEST
+
+20261129_083738 ## Derived Variable Values:
+20261129_083738 STARTTIME: 083738
+20261129_083738 LOGDATE: 20261129_083738
+20261129_083738 JOB=job_update_crm
+
+20261129_083738 ###############################################################
+20261129_083738 ### RUNNING UPDATE CRM SCRIPT
+20261129_083738 ###############################################################
+
+20261129_083738 ## Checking if script exists
+20261129_083738 Script File: /scripts/marketing/campaigns/job_update_crm/job_update_crm.sql
+20261129_083738 File exists...
+
+20261129_083738 ## Running script
+20261129_083738  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Configuration file contains deprecated parameters.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261129_083804
+20261129_083804
+Execution Return Code: 2
+20261129_083804
+---------
+JOB ERROR
+---------
+Start Time: 083738, End Time: 083804
