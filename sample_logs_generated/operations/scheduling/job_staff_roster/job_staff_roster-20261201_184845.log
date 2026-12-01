@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261201_184845
+----------------------
+20261201_184845 ## Passed Parameter Values:
+20261201_184845 DOMAIN: operations
+20261201_184845 SUB_DOMAIN: scheduling
+20261201_184845 USER_NAME: logistics_manager
+20261201_184845 TABLE_NAME: job_staff_roster
+20261201_184845 EXEC_SCOPE: UAT
+
+20261201_184845 ## Derived Variable Values:
+20261201_184845 STARTTIME: 184845
+20261201_184845 LOGDATE: 20261201_184845
+20261201_184845 JOB=job_staff_roster
+
+20261201_184845 ###############################################################
+20261201_184845 ### RUNNING STAFF ROSTER SCRIPT
+20261201_184845 ###############################################################
+
+20261201_184845 ## Checking if script exists
+20261201_184845 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261201_184845 File exists...
+
+20261201_184845 ## Running script
+20261201_184845  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Scheduling report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261201_184945
+20261201_184945
+Execution Return Code: 1
+20261201_184945
+---------
+JOB ERROR
+---------
+Start Time: 184845, End Time: 184945

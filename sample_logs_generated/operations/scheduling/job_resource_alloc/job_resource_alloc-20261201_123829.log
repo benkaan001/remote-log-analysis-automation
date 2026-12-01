@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261201_123829
+----------------------
+20261201_123829 ## Passed Parameter Values:
+20261201_123829 DOMAIN: operations
+20261201_123829 SUB_DOMAIN: scheduling
+20261201_123829 USER_NAME: logistics_manager
+20261201_123829 TABLE_NAME: job_resource_alloc
+20261201_123829 EXEC_SCOPE: TEST
+
+20261201_123829 ## Derived Variable Values:
+20261201_123829 STARTTIME: 123829
+20261201_123829 LOGDATE: 20261201_123829
+20261201_123829 JOB=job_resource_alloc
+
+20261201_123829 ###############################################################
+20261201_123829 ### RUNNING RESOURCE ALLOC SCRIPT
+20261201_123829 ###############################################################
+
+20261201_123829 ## Checking if script exists
+20261201_123829 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261201_123829 File exists...
+
+20261201_123829 ## Running script
+20261201_123829  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Resource allocation sub-optimal, consider adjusting configuration.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261201_123847
+20261201_123847
+Execution Return Code: 2
+20261201_123847
+---------
+JOB ERROR
+---------
+Start Time: 123829, End Time: 123847
