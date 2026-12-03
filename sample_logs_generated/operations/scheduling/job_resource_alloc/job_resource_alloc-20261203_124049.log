@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261203_124049
+----------------------
+20261203_124049 ## Passed Parameter Values:
+20261203_124049 DOMAIN: operations
+20261203_124049 SUB_DOMAIN: scheduling
+20261203_124049 USER_NAME: scheduler
+20261203_124049 TABLE_NAME: job_resource_alloc
+20261203_124049 EXEC_SCOPE: DEV
+
+20261203_124049 ## Derived Variable Values:
+20261203_124049 STARTTIME: 124049
+20261203_124049 LOGDATE: 20261203_124049
+20261203_124049 JOB=job_resource_alloc
+
+20261203_124049 ###############################################################
+20261203_124049 ### RUNNING RESOURCE ALLOC SCRIPT
+20261203_124049 ###############################################################
+
+20261203_124049 ## Checking if script exists
+20261203_124049 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261203_124049 File exists...
+
+20261203_124049 ## Running script
+20261203_124049  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261203_124145
+20261203_124145
+Execution Return Code: 0
+20261203_124145
+-----------
+JOB SUCCESS
+-----------
+Start Time: 124049, End Time: 124145

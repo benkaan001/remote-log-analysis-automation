@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261203_020435
+----------------------
+20261203_020435 ## Passed Parameter Values:
+20261203_020435 DOMAIN: operations
+20261203_020435 SUB_DOMAIN: scheduling
+20261203_020435 USER_NAME: scheduler
+20261203_020435 TABLE_NAME: job_staff_roster
+20261203_020435 EXEC_SCOPE: PROD
+
+20261203_020435 ## Derived Variable Values:
+20261203_020435 STARTTIME: 020435
+20261203_020435 LOGDATE: 20261203_020435
+20261203_020435 JOB=job_staff_roster
+
+20261203_020435 ###############################################################
+20261203_020435 ### RUNNING STAFF ROSTER SCRIPT
+20261203_020435 ###############################################################
+
+20261203_020435 ## Checking if script exists
+20261203_020435 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261203_020435 File exists...
+
+20261203_020435 ## Running script
+20261203_020435  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261203_020514
+20261203_020514
+Execution Return Code: 0
+20261203_020514
+-----------
+JOB SUCCESS
+-----------
+Start Time: 020435, End Time: 020514

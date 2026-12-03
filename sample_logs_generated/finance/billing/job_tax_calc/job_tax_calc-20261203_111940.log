@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261203_111940
+----------------------
+20261203_111940 ## Passed Parameter Values:
+20261203_111940 DOMAIN: finance
+20261203_111940 SUB_DOMAIN: billing
+20261203_111940 USER_NAME: finance_admin
+20261203_111940 TABLE_NAME: job_tax_calc
+20261203_111940 EXEC_SCOPE: UAT
+
+20261203_111940 ## Derived Variable Values:
+20261203_111940 STARTTIME: 111940
+20261203_111940 LOGDATE: 20261203_111940
+20261203_111940 JOB=job_tax_calc
+
+20261203_111940 ###############################################################
+20261203_111940 ### RUNNING TAX CALC SCRIPT
+20261203_111940 ###############################################################
+
+20261203_111940 ## Checking if script exists
+20261203_111940 Script File: /scripts/finance/billing/job_tax_calc/job_tax_calc.sql
+20261203_111940 File exists...
+
+20261203_111940 ## Running script
+20261203_111940  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Tax calculation failed: Missing tax rate for region.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261203_112011
+20261203_112011
+Execution Return Code: 4
+20261203_112011
+---------
+JOB ERROR
+---------
+Start Time: 111940, End Time: 112011

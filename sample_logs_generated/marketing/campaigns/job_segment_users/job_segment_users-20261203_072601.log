@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261203_072601
+----------------------
+20261203_072601 ## Passed Parameter Values:
+20261203_072601 DOMAIN: marketing
+20261203_072601 SUB_DOMAIN: campaigns
+20261203_072601 USER_NAME: analyst1
+20261203_072601 TABLE_NAME: job_segment_users
+20261203_072601 EXEC_SCOPE: DEV
+
+20261203_072601 ## Derived Variable Values:
+20261203_072601 STARTTIME: 072601
+20261203_072601 LOGDATE: 20261203_072601
+20261203_072601 JOB=job_segment_users
+
+20261203_072601 ###############################################################
+20261203_072601 ### RUNNING SEGMENT USERS SCRIPT
+20261203_072601 ###############################################################
+
+20261203_072601 ## Checking if script exists
+20261203_072601 Script File: /scripts/marketing/campaigns/job_segment_users/job_segment_users.sql
+20261203_072601 File exists...
+
+20261203_072601 ## Running script
+20261203_072601  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261203_072644
+20261203_072644
+Execution Return Code: 0
+20261203_072644
+-----------
+JOB SUCCESS
+-----------
+Start Time: 072601, End Time: 072644

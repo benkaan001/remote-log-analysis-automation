@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261203_142912
+----------------------
+20261203_142912 ## Passed Parameter Values:
+20261203_142912 DOMAIN: hr
+20261203_142912 SUB_DOMAIN: recruiting
+20261203_142912 USER_NAME: hr_user1
+20261203_142912 TABLE_NAME: job_candidate_screen
+20261203_142912 EXEC_SCOPE: PROD
+
+20261203_142912 ## Derived Variable Values:
+20261203_142912 STARTTIME: 142912
+20261203_142912 LOGDATE: 20261203_142912
+20261203_142912 JOB=job_candidate_screen
+
+20261203_142912 ###############################################################
+20261203_142912 ### RUNNING CANDIDATE SCREEN SCRIPT
+20261203_142912 ###############################################################
+
+20261203_142912 ## Checking if script exists
+20261203_142912 Script File: /scripts/hr/recruiting/job_candidate_screen/job_candidate_screen.sql
+20261203_142912 File exists...
+
+20261203_142912 ## Running script
+20261203_142912  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261203_142933
+20261203_142933
+Execution Return Code: 0
+20261203_142933
+-----------
+JOB SUCCESS
+-----------
+Start Time: 142912, End Time: 142933

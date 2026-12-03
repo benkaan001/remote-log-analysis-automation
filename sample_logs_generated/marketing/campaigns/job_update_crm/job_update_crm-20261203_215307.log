@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261203_215307
+----------------------
+20261203_215307 ## Passed Parameter Values:
+20261203_215307 DOMAIN: marketing
+20261203_215307 SUB_DOMAIN: campaigns
+20261203_215307 USER_NAME: analyst1
+20261203_215307 TABLE_NAME: job_update_crm
+20261203_215307 EXEC_SCOPE: UAT
+
+20261203_215307 ## Derived Variable Values:
+20261203_215307 STARTTIME: 215307
+20261203_215307 LOGDATE: 20261203_215307
+20261203_215307 JOB=job_update_crm
+
+20261203_215307 ###############################################################
+20261203_215307 ### RUNNING UPDATE CRM SCRIPT
+20261203_215307 ###############################################################
+
+20261203_215307 ## Checking if script exists
+20261203_215307 Script File: /scripts/marketing/campaigns/job_update_crm/job_update_crm.sql
+20261203_215307 File exists...
+
+20261203_215307 ## Running script
+20261203_215307  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Memory allocation error during data processing.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261203_215357
+20261203_215357
+Execution Return Code: 4
+20261203_215357
+---------
+JOB ERROR
+---------
+Start Time: 215307, End Time: 215357

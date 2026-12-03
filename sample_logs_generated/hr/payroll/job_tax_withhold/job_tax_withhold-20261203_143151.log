@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261203_143151
+----------------------
+20261203_143151 ## Passed Parameter Values:
+20261203_143151 DOMAIN: hr
+20261203_143151 SUB_DOMAIN: payroll
+20261203_143151 USER_NAME: recruiter1
+20261203_143151 TABLE_NAME: job_tax_withhold
+20261203_143151 EXEC_SCOPE: DEV
+
+20261203_143151 ## Derived Variable Values:
+20261203_143151 STARTTIME: 143151
+20261203_143151 LOGDATE: 20261203_143151
+20261203_143151 JOB=job_tax_withhold
+
+20261203_143151 ###############################################################
+20261203_143151 ### RUNNING TAX WITHHOLD SCRIPT
+20261203_143151 ###############################################################
+
+20261203_143151 ## Checking if script exists
+20261203_143151 Script File: /scripts/hr/payroll/job_tax_withhold/job_tax_withhold.sql
+20261203_143151 File exists...
+
+20261203_143151 ## Running script
+20261203_143151  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Payroll generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261203_143207
+20261203_143207
+Execution Return Code: 4
+20261203_143207
+---------
+JOB ERROR
+---------
+Start Time: 143151, End Time: 143207

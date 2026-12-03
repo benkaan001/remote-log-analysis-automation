@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261203_202144
+----------------------
+20261203_202144 ## Passed Parameter Values:
+20261203_202144 DOMAIN: hr
+20261203_202144 SUB_DOMAIN: recruiting
+20261203_202144 USER_NAME: hr_user1
+20261203_202144 TABLE_NAME: job_interview_sched
+20261203_202144 EXEC_SCOPE: PROD
+
+20261203_202144 ## Derived Variable Values:
+20261203_202144 STARTTIME: 202144
+20261203_202144 LOGDATE: 20261203_202144
+20261203_202144 JOB=job_interview_sched
+
+20261203_202144 ###############################################################
+20261203_202144 ### RUNNING INTERVIEW SCHED SCRIPT
+20261203_202144 ###############################################################
+
+20261203_202144 ## Checking if script exists
+20261203_202144 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261203_202144 File exists...
+
+20261203_202144 ## Running script
+20261203_202144  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Recruiting report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261203_202244
+20261203_202244
+Execution Return Code: 1
+20261203_202244
+---------
+JOB ERROR
+---------
+Start Time: 202144, End Time: 202244
