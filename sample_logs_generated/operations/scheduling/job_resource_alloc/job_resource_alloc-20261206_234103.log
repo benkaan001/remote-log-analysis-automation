@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261206_234103
+----------------------
+20261206_234103 ## Passed Parameter Values:
+20261206_234103 DOMAIN: operations
+20261206_234103 SUB_DOMAIN: scheduling
+20261206_234103 USER_NAME: logistics_manager
+20261206_234103 TABLE_NAME: job_resource_alloc
+20261206_234103 EXEC_SCOPE: TEST
+
+20261206_234103 ## Derived Variable Values:
+20261206_234103 STARTTIME: 234103
+20261206_234103 LOGDATE: 20261206_234103
+20261206_234103 JOB=job_resource_alloc
+
+20261206_234103 ###############################################################
+20261206_234103 ### RUNNING RESOURCE ALLOC SCRIPT
+20261206_234103 ###############################################################
+
+20261206_234103 ## Checking if script exists
+20261206_234103 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261206_234103 File exists...
+
+20261206_234103 ## Running script
+20261206_234103  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Scheduling aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261206_234109
+20261206_234109
+Execution Return Code: 4
+20261206_234109
+---------
+JOB ERROR
+---------
+Start Time: 234103, End Time: 234109

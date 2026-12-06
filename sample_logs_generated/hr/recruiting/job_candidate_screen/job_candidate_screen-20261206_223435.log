@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261206_223435
+----------------------
+20261206_223435 ## Passed Parameter Values:
+20261206_223435 DOMAIN: hr
+20261206_223435 SUB_DOMAIN: recruiting
+20261206_223435 USER_NAME: hr_user1
+20261206_223435 TABLE_NAME: job_candidate_screen
+20261206_223435 EXEC_SCOPE: TEST
+
+20261206_223435 ## Derived Variable Values:
+20261206_223435 STARTTIME: 223435
+20261206_223435 LOGDATE: 20261206_223435
+20261206_223435 JOB=job_candidate_screen
+
+20261206_223435 ###############################################################
+20261206_223435 ### RUNNING CANDIDATE SCREEN SCRIPT
+20261206_223435 ###############################################################
+
+20261206_223435 ## Checking if script exists
+20261206_223435 Script File: /scripts/hr/recruiting/job_candidate_screen/job_candidate_screen.sql
+20261206_223435 File exists...
+
+20261206_223435 ## Running script
+20261206_223435  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Recruiting generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261206_223523
+20261206_223523
+Execution Return Code: 4
+20261206_223523
+---------
+JOB ERROR
+---------
+Start Time: 223435, End Time: 223523

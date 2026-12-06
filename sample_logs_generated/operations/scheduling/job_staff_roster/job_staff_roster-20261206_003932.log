@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261206_003932
+----------------------
+20261206_003932 ## Passed Parameter Values:
+20261206_003932 DOMAIN: operations
+20261206_003932 SUB_DOMAIN: scheduling
+20261206_003932 USER_NAME: logistics_manager
+20261206_003932 TABLE_NAME: job_staff_roster
+20261206_003932 EXEC_SCOPE: PROD
+
+20261206_003932 ## Derived Variable Values:
+20261206_003932 STARTTIME: 003932
+20261206_003932 LOGDATE: 20261206_003932
+20261206_003932 JOB=job_staff_roster
+
+20261206_003932 ###############################################################
+20261206_003932 ### RUNNING STAFF ROSTER SCRIPT
+20261206_003932 ###############################################################
+
+20261206_003932 ## Checking if script exists
+20261206_003932 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261206_003932 File exists...
+
+20261206_003932 ## Running script
+20261206_003932  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Division by zero encountered in calculation.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261206_004024
+20261206_004024
+Execution Return Code: 4
+20261206_004024
+---------
+JOB ERROR
+---------
+Start Time: 003932, End Time: 004024

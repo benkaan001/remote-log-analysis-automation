@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261206_205934
+----------------------
+20261206_205934 ## Passed Parameter Values:
+20261206_205934 DOMAIN: finance
+20261206_205934 SUB_DOMAIN: reporting
+20261206_205934 USER_NAME: finance_user1
+20261206_205934 TABLE_NAME: job_report_daily
+20261206_205934 EXEC_SCOPE: TEST
+
+20261206_205934 ## Derived Variable Values:
+20261206_205934 STARTTIME: 205934
+20261206_205934 LOGDATE: 20261206_205934
+20261206_205934 JOB=job_report_daily
+
+20261206_205934 ###############################################################
+20261206_205934 ### RUNNING REPORT DAILY SCRIPT
+20261206_205934 ###############################################################
+
+20261206_205934 ## Checking if script exists
+20261206_205934 Script File: /scripts/finance/reporting/job_report_daily/job_report_daily.sql
+20261206_205934 File exists...
+
+20261206_205934 ## Running script
+20261206_205934  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Unexpected NULL values in required columns.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261206_210001
+20261206_210001
+Execution Return Code: 4
+20261206_210001
+---------
+JOB ERROR
+---------
+Start Time: 205934, End Time: 210001

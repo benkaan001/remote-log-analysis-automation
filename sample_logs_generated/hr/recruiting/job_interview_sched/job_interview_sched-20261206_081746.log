@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261206_081746
+----------------------
+20261206_081746 ## Passed Parameter Values:
+20261206_081746 DOMAIN: hr
+20261206_081746 SUB_DOMAIN: recruiting
+20261206_081746 USER_NAME: payroll_admin
+20261206_081746 TABLE_NAME: job_interview_sched
+20261206_081746 EXEC_SCOPE: UAT
+
+20261206_081746 ## Derived Variable Values:
+20261206_081746 STARTTIME: 081746
+20261206_081746 LOGDATE: 20261206_081746
+20261206_081746 JOB=job_interview_sched
+
+20261206_081746 ###############################################################
+20261206_081746 ### RUNNING INTERVIEW SCHED SCRIPT
+20261206_081746 ###############################################################
+
+20261206_081746 ## Checking if script exists
+20261206_081746 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261206_081746 File exists...
+
+20261206_081746 ## Running script
+20261206_081746  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261206_081838
+20261206_081838
+Execution Return Code: 0
+20261206_081838
+-----------
+JOB SUCCESS
+-----------
+Start Time: 081746, End Time: 081838

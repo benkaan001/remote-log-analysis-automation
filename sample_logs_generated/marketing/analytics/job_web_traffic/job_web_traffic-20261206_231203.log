@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261206_231203
+----------------------
+20261206_231203 ## Passed Parameter Values:
+20261206_231203 DOMAIN: marketing
+20261206_231203 SUB_DOMAIN: analytics
+20261206_231203 USER_NAME: analyst1
+20261206_231203 TABLE_NAME: job_web_traffic
+20261206_231203 EXEC_SCOPE: TEST
+
+20261206_231203 ## Derived Variable Values:
+20261206_231203 STARTTIME: 231203
+20261206_231203 LOGDATE: 20261206_231203
+20261206_231203 JOB=job_web_traffic
+
+20261206_231203 ###############################################################
+20261206_231203 ### RUNNING WEB TRAFFIC SCRIPT
+20261206_231203 ###############################################################
+
+20261206_231203 ## Checking if script exists
+20261206_231203 Script File: /scripts/marketing/analytics/job_web_traffic/job_web_traffic.sql
+20261206_231203 File exists...
+
+20261206_231203 ## Running script
+20261206_231203  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Unexpected NULL values in required columns.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261206_231302
+20261206_231302
+Execution Return Code: 4
+20261206_231302
+---------
+JOB ERROR
+---------
+Start Time: 231203, End Time: 231302
