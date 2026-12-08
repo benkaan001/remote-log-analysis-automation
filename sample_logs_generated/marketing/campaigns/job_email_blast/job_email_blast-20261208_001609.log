@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261208_001609
+----------------------
+20261208_001609 ## Passed Parameter Values:
+20261208_001609 DOMAIN: marketing
+20261208_001609 SUB_DOMAIN: campaigns
+20261208_001609 USER_NAME: analyst1
+20261208_001609 TABLE_NAME: job_email_blast
+20261208_001609 EXEC_SCOPE: PROD
+
+20261208_001609 ## Derived Variable Values:
+20261208_001609 STARTTIME: 001609
+20261208_001609 LOGDATE: 20261208_001609
+20261208_001609 JOB=job_email_blast
+
+20261208_001609 ###############################################################
+20261208_001609 ### RUNNING EMAIL BLAST SCRIPT
+20261208_001609 ###############################################################
+
+20261208_001609 ## Checking if script exists
+20261208_001609 Script File: /scripts/marketing/campaigns/job_email_blast/job_email_blast.sql
+20261208_001609 File exists...
+
+20261208_001609 ## Running script
+20261208_001609  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: CRM update failed: API authentication error.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261208_001626
+20261208_001626
+Execution Return Code: 2
+20261208_001626
+---------
+JOB ERROR
+---------
+Start Time: 001609, End Time: 001626

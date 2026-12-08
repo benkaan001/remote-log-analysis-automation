@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261208_140620
+----------------------
+20261208_140620 ## Passed Parameter Values:
+20261208_140620 DOMAIN: operations
+20261208_140620 SUB_DOMAIN: logistics
+20261208_140620 USER_NAME: ops_user1
+20261208_140620 TABLE_NAME: job_inventory_check
+20261208_140620 EXEC_SCOPE: UAT
+
+20261208_140620 ## Derived Variable Values:
+20261208_140620 STARTTIME: 140620
+20261208_140620 LOGDATE: 20261208_140620
+20261208_140620 JOB=job_inventory_check
+
+20261208_140620 ###############################################################
+20261208_140620 ### RUNNING INVENTORY CHECK SCRIPT
+20261208_140620 ###############################################################
+
+20261208_140620 ## Checking if script exists
+20261208_140620 Script File: /scripts/operations/logistics/job_inventory_check/job_inventory_check.sql
+20261208_140620 File exists...
+
+20261208_140620 ## Running script
+20261208_140620  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Logistics calculation failed: Missing tax rate for region.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261208_140630
+20261208_140630
+Execution Return Code: 8
+20261208_140630
+---------
+JOB ERROR
+---------
+Start Time: 140620, End Time: 140630

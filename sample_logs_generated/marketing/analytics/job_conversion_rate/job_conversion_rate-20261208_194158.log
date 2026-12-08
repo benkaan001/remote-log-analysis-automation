@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261208_194158
+----------------------
+20261208_194158 ## Passed Parameter Values:
+20261208_194158 DOMAIN: marketing
+20261208_194158 SUB_DOMAIN: analytics
+20261208_194158 USER_NAME: analyst1
+20261208_194158 TABLE_NAME: job_conversion_rate
+20261208_194158 EXEC_SCOPE: UAT
+
+20261208_194158 ## Derived Variable Values:
+20261208_194158 STARTTIME: 194158
+20261208_194158 LOGDATE: 20261208_194158
+20261208_194158 JOB=job_conversion_rate
+
+20261208_194158 ###############################################################
+20261208_194158 ### RUNNING CONVERSION RATE SCRIPT
+20261208_194158 ###############################################################
+
+20261208_194158 ## Checking if script exists
+20261208_194158 Script File: /scripts/marketing/analytics/job_conversion_rate/job_conversion_rate.sql
+20261208_194158 File exists...
+
+20261208_194158 ## Running script
+20261208_194158  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261208_194232
+20261208_194232
+Execution Return Code: 0
+20261208_194232
+-----------
+JOB SUCCESS
+-----------
+Start Time: 194158, End Time: 194232

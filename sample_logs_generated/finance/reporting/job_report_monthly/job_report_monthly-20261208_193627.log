@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261208_193627
+----------------------
+20261208_193627 ## Passed Parameter Values:
+20261208_193627 DOMAIN: finance
+20261208_193627 SUB_DOMAIN: reporting
+20261208_193627 USER_NAME: finance_admin
+20261208_193627 TABLE_NAME: job_report_monthly
+20261208_193627 EXEC_SCOPE: TEST
+
+20261208_193627 ## Derived Variable Values:
+20261208_193627 STARTTIME: 193627
+20261208_193627 LOGDATE: 20261208_193627
+20261208_193627 JOB=job_report_monthly
+
+20261208_193627 ###############################################################
+20261208_193627 ### RUNNING REPORT MONTHLY SCRIPT
+20261208_193627 ###############################################################
+
+20261208_193627 ## Checking if script exists
+20261208_193627 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261208_193627 File exists...
+
+20261208_193627 ## Running script
+20261208_193627  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Report generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261208_193711
+20261208_193711
+Execution Return Code: 1
+20261208_193711
+---------
+JOB ERROR
+---------
+Start Time: 193627, End Time: 193711

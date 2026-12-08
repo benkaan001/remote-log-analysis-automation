@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261208_101024
+----------------------
+20261208_101024 ## Passed Parameter Values:
+20261208_101024 DOMAIN: hr
+20261208_101024 SUB_DOMAIN: payroll
+20261208_101024 USER_NAME: payroll_admin
+20261208_101024 TABLE_NAME: job_tax_withhold
+20261208_101024 EXEC_SCOPE: TEST
+
+20261208_101024 ## Derived Variable Values:
+20261208_101024 STARTTIME: 101024
+20261208_101024 LOGDATE: 20261208_101024
+20261208_101024 JOB=job_tax_withhold
+
+20261208_101024 ###############################################################
+20261208_101024 ### RUNNING TAX WITHHOLD SCRIPT
+20261208_101024 ###############################################################
+
+20261208_101024 ## Checking if script exists
+20261208_101024 Script File: /scripts/hr/payroll/job_tax_withhold/job_tax_withhold.sql
+20261208_101024 File exists...
+
+20261208_101024 ## Running script
+20261208_101024  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Payroll report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261208_101100
+20261208_101100
+Execution Return Code: 1
+20261208_101100
+---------
+JOB ERROR
+---------
+Start Time: 101024, End Time: 101100
