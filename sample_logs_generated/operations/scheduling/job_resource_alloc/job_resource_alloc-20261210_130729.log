@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261210_130729
+----------------------
+20261210_130729 ## Passed Parameter Values:
+20261210_130729 DOMAIN: operations
+20261210_130729 SUB_DOMAIN: scheduling
+20261210_130729 USER_NAME: scheduler
+20261210_130729 TABLE_NAME: job_resource_alloc
+20261210_130729 EXEC_SCOPE: UAT
+
+20261210_130729 ## Derived Variable Values:
+20261210_130729 STARTTIME: 130729
+20261210_130729 LOGDATE: 20261210_130729
+20261210_130729 JOB=job_resource_alloc
+
+20261210_130729 ###############################################################
+20261210_130729 ### RUNNING RESOURCE ALLOC SCRIPT
+20261210_130729 ###############################################################
+
+20261210_130729 ## Checking if script exists
+20261210_130729 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261210_130729 File exists...
+
+20261210_130729 ## Running script
+20261210_130729  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Non-critical data quality issue detected: Null values in optional fields.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261210_130826
+20261210_130826
+Execution Return Code: 1
+20261210_130826
+---------
+JOB ERROR
+---------
+Start Time: 130729, End Time: 130826

@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261210_134215
+----------------------
+20261210_134215 ## Passed Parameter Values:
+20261210_134215 DOMAIN: operations
+20261210_134215 SUB_DOMAIN: logistics
+20261210_134215 USER_NAME: ops_user1
+20261210_134215 TABLE_NAME: job_shipment_track
+20261210_134215 EXEC_SCOPE: DEV
+
+20261210_134215 ## Derived Variable Values:
+20261210_134215 STARTTIME: 134215
+20261210_134215 LOGDATE: 20261210_134215
+20261210_134215 JOB=job_shipment_track
+
+20261210_134215 ###############################################################
+20261210_134215 ### RUNNING SHIPMENT TRACK SCRIPT
+20261210_134215 ###############################################################
+
+20261210_134215 ## Checking if script exists
+20261210_134215 Script File: /scripts/operations/logistics/job_shipment_track/job_shipment_track.sql
+20261210_134215 File exists...
+
+20261210_134215 ## Running script
+20261210_134215  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Logistics calculation failed: Missing tax rate for region.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261210_134315
+20261210_134315
+Execution Return Code: 4
+20261210_134315
+---------
+JOB ERROR
+---------
+Start Time: 134215, End Time: 134315

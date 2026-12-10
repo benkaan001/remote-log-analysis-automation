@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261210_181736
+----------------------
+20261210_181736 ## Passed Parameter Values:
+20261210_181736 DOMAIN: operations
+20261210_181736 SUB_DOMAIN: scheduling
+20261210_181736 USER_NAME: logistics_manager
+20261210_181736 TABLE_NAME: job_staff_roster
+20261210_181736 EXEC_SCOPE: TEST
+
+20261210_181736 ## Derived Variable Values:
+20261210_181736 STARTTIME: 181736
+20261210_181736 LOGDATE: 20261210_181736
+20261210_181736 JOB=job_staff_roster
+
+20261210_181736 ###############################################################
+20261210_181736 ### RUNNING STAFF ROSTER SCRIPT
+20261210_181736 ###############################################################
+
+20261210_181736 ## Checking if script exists
+20261210_181736 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261210_181736 File exists...
+
+20261210_181736 ## Running script
+20261210_181736  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Analysis completed with no issues.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261210_181742
+20261210_181742
+Execution Return Code: 0
+20261210_181742
+-----------
+JOB SUCCESS
+-----------
+Start Time: 181736, End Time: 181742

@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261210_164734
+----------------------
+20261210_164734 ## Passed Parameter Values:
+20261210_164734 DOMAIN: finance
+20261210_164734 SUB_DOMAIN: reporting
+20261210_164734 USER_NAME: finance_admin
+20261210_164734 TABLE_NAME: job_report_monthly
+20261210_164734 EXEC_SCOPE: PROD
+
+20261210_164734 ## Derived Variable Values:
+20261210_164734 STARTTIME: 164734
+20261210_164734 LOGDATE: 20261210_164734
+20261210_164734 JOB=job_report_monthly
+
+20261210_164734 ###############################################################
+20261210_164734 ### RUNNING REPORT MONTHLY SCRIPT
+20261210_164734 ###############################################################
+
+20261210_164734 ## Checking if script exists
+20261210_164734 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261210_164734 File exists...
+
+20261210_164734 ## Running script
+20261210_164734  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Monthly aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261210_164742
+20261210_164742
+Execution Return Code: 1
+20261210_164742
+---------
+JOB ERROR
+---------
+Start Time: 164734, End Time: 164742

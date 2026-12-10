@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261210_145122
+----------------------
+20261210_145122 ## Passed Parameter Values:
+20261210_145122 DOMAIN: hr
+20261210_145122 SUB_DOMAIN: recruiting
+20261210_145122 USER_NAME: hr_user1
+20261210_145122 TABLE_NAME: job_offer_gen
+20261210_145122 EXEC_SCOPE: UAT
+
+20261210_145122 ## Derived Variable Values:
+20261210_145122 STARTTIME: 145122
+20261210_145122 LOGDATE: 20261210_145122
+20261210_145122 JOB=job_offer_gen
+
+20261210_145122 ###############################################################
+20261210_145122 ### RUNNING OFFER GEN SCRIPT
+20261210_145122 ###############################################################
+
+20261210_145122 ## Checking if script exists
+20261210_145122 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261210_145122 File exists...
+
+20261210_145122 ## Running script
+20261210_145122  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Performance warning: Query execution exceeded threshold.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261210_145152
+20261210_145152
+Execution Return Code: 1
+20261210_145152
+---------
+JOB ERROR
+---------
+Start Time: 145122, End Time: 145152

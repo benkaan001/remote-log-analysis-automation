@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261210_165510
+----------------------
+20261210_165510 ## Passed Parameter Values:
+20261210_165510 DOMAIN: hr
+20261210_165510 SUB_DOMAIN: recruiting
+20261210_165510 USER_NAME: recruiter1
+20261210_165510 TABLE_NAME: job_interview_sched
+20261210_165510 EXEC_SCOPE: PROD
+
+20261210_165510 ## Derived Variable Values:
+20261210_165510 STARTTIME: 165510
+20261210_165510 LOGDATE: 20261210_165510
+20261210_165510 JOB=job_interview_sched
+
+20261210_165510 ###############################################################
+20261210_165510 ### RUNNING INTERVIEW SCHED SCRIPT
+20261210_165510 ###############################################################
+
+20261210_165510 ## Checking if script exists
+20261210_165510 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261210_165510 File exists...
+
+20261210_165510 ## Running script
+20261210_165510  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Recruiting aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261210_165521
+20261210_165521
+Execution Return Code: 4
+20261210_165521
+---------
+JOB ERROR
+---------
+Start Time: 165510, End Time: 165521

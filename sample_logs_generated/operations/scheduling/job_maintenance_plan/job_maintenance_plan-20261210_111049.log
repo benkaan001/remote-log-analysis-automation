@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261210_111049
+----------------------
+20261210_111049 ## Passed Parameter Values:
+20261210_111049 DOMAIN: operations
+20261210_111049 SUB_DOMAIN: scheduling
+20261210_111049 USER_NAME: ops_user1
+20261210_111049 TABLE_NAME: job_maintenance_plan
+20261210_111049 EXEC_SCOPE: TEST
+
+20261210_111049 ## Derived Variable Values:
+20261210_111049 STARTTIME: 111049
+20261210_111049 LOGDATE: 20261210_111049
+20261210_111049 JOB=job_maintenance_plan
+
+20261210_111049 ###############################################################
+20261210_111049 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261210_111049 ###############################################################
+
+20261210_111049 ## Checking if script exists
+20261210_111049 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261210_111049 File exists...
+
+20261210_111049 ## Running script
+20261210_111049  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Division by zero encountered in calculation.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261210_111104
+20261210_111104
+Execution Return Code: 4
+20261210_111104
+---------
+JOB ERROR
+---------
+Start Time: 111049, End Time: 111104
