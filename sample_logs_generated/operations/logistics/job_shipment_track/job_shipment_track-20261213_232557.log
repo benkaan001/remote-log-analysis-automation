@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261213_232557
+----------------------
+20261213_232557 ## Passed Parameter Values:
+20261213_232557 DOMAIN: operations
+20261213_232557 SUB_DOMAIN: logistics
+20261213_232557 USER_NAME: scheduler
+20261213_232557 TABLE_NAME: job_shipment_track
+20261213_232557 EXEC_SCOPE: DEV
+
+20261213_232557 ## Derived Variable Values:
+20261213_232557 STARTTIME: 232557
+20261213_232557 LOGDATE: 20261213_232557
+20261213_232557 JOB=job_shipment_track
+
+20261213_232557 ###############################################################
+20261213_232557 ### RUNNING SHIPMENT TRACK SCRIPT
+20261213_232557 ###############################################################
+
+20261213_232557 ## Checking if script exists
+20261213_232557 Script File: /scripts/operations/logistics/job_shipment_track/job_shipment_track.sql
+20261213_232557 File exists...
+
+20261213_232557 ## Running script
+20261213_232557  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261213_232636
+20261213_232636
+Execution Return Code: 0
+20261213_232636
+-----------
+JOB SUCCESS
+-----------
+Start Time: 232557, End Time: 232636

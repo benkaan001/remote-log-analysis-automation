@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261213_001400
+----------------------
+20261213_001400 ## Passed Parameter Values:
+20261213_001400 DOMAIN: finance
+20261213_001400 SUB_DOMAIN: billing
+20261213_001400 USER_NAME: accountant1
+20261213_001400 TABLE_NAME: job_payment_proc
+20261213_001400 EXEC_SCOPE: PROD
+
+20261213_001400 ## Derived Variable Values:
+20261213_001400 STARTTIME: 001400
+20261213_001400 LOGDATE: 20261213_001400
+20261213_001400 JOB=job_payment_proc
+
+20261213_001400 ###############################################################
+20261213_001400 ### RUNNING PAYMENT PROC SCRIPT
+20261213_001400 ###############################################################
+
+20261213_001400 ## Checking if script exists
+20261213_001400 Script File: /scripts/finance/billing/job_payment_proc/job_payment_proc.sql
+20261213_001400 File exists...
+
+20261213_001400 ## Running script
+20261213_001400  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261213_001458
+20261213_001458
+Execution Return Code: 0
+20261213_001458
+-----------
+JOB SUCCESS
+-----------
+Start Time: 001400, End Time: 001458

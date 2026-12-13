@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261213_232414
+----------------------
+20261213_232414 ## Passed Parameter Values:
+20261213_232414 DOMAIN: operations
+20261213_232414 SUB_DOMAIN: logistics
+20261213_232414 USER_NAME: logistics_manager
+20261213_232414 TABLE_NAME: job_warehouse_mgmt
+20261213_232414 EXEC_SCOPE: TEST
+
+20261213_232414 ## Derived Variable Values:
+20261213_232414 STARTTIME: 232414
+20261213_232414 LOGDATE: 20261213_232414
+20261213_232414 JOB=job_warehouse_mgmt
+
+20261213_232414 ###############################################################
+20261213_232414 ### RUNNING WAREHOUSE MGMT SCRIPT
+20261213_232414 ###############################################################
+
+20261213_232414 ## Checking if script exists
+20261213_232414 Script File: /scripts/operations/logistics/job_warehouse_mgmt/job_warehouse_mgmt.sql
+20261213_232414 File exists...
+
+20261213_232414 ## Running script
+20261213_232414  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261213_232429
+20261213_232429
+Execution Return Code: 0
+20261213_232429
+-----------
+JOB SUCCESS
+-----------
+Start Time: 232414, End Time: 232429

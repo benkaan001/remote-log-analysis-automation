@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261213_085255
+----------------------
+20261213_085255 ## Passed Parameter Values:
+20261213_085255 DOMAIN: operations
+20261213_085255 SUB_DOMAIN: scheduling
+20261213_085255 USER_NAME: scheduler
+20261213_085255 TABLE_NAME: job_staff_roster
+20261213_085255 EXEC_SCOPE: UAT
+
+20261213_085255 ## Derived Variable Values:
+20261213_085255 STARTTIME: 085255
+20261213_085255 LOGDATE: 20261213_085255
+20261213_085255 JOB=job_staff_roster
+
+20261213_085255 ###############################################################
+20261213_085255 ### RUNNING STAFF ROSTER SCRIPT
+20261213_085255 ###############################################################
+
+20261213_085255 ## Checking if script exists
+20261213_085255 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261213_085255 File exists...
+
+20261213_085255 ## Running script
+20261213_085255  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Scheduling report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261213_085305
+20261213_085305
+Execution Return Code: 1
+20261213_085305
+---------
+JOB ERROR
+---------
+Start Time: 085255, End Time: 085305

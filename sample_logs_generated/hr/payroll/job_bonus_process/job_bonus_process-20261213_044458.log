@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261213_044458
+----------------------
+20261213_044458 ## Passed Parameter Values:
+20261213_044458 DOMAIN: hr
+20261213_044458 SUB_DOMAIN: payroll
+20261213_044458 USER_NAME: recruiter1
+20261213_044458 TABLE_NAME: job_bonus_process
+20261213_044458 EXEC_SCOPE: DEV
+
+20261213_044458 ## Derived Variable Values:
+20261213_044458 STARTTIME: 044458
+20261213_044458 LOGDATE: 20261213_044458
+20261213_044458 JOB=job_bonus_process
+
+20261213_044458 ###############################################################
+20261213_044458 ### RUNNING BONUS PROCESS SCRIPT
+20261213_044458 ###############################################################
+
+20261213_044458 ## Checking if script exists
+20261213_044458 Script File: /scripts/hr/payroll/job_bonus_process/job_bonus_process.sql
+20261213_044458 File exists...
+
+20261213_044458 ## Running script
+20261213_044458  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Script completed with warnings: Missing optional parameters.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261213_044529
+20261213_044529
+Execution Return Code: 1
+20261213_044529
+---------
+JOB ERROR
+---------
+Start Time: 044458, End Time: 044529

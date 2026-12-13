@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261213_222124
+----------------------
+20261213_222124 ## Passed Parameter Values:
+20261213_222124 DOMAIN: hr
+20261213_222124 SUB_DOMAIN: payroll
+20261213_222124 USER_NAME: recruiter1
+20261213_222124 TABLE_NAME: job_salary_calc
+20261213_222124 EXEC_SCOPE: DEV
+
+20261213_222124 ## Derived Variable Values:
+20261213_222124 STARTTIME: 222124
+20261213_222124 LOGDATE: 20261213_222124
+20261213_222124 JOB=job_salary_calc
+
+20261213_222124 ###############################################################
+20261213_222124 ### RUNNING SALARY CALC SCRIPT
+20261213_222124 ###############################################################
+
+20261213_222124 ## Checking if script exists
+20261213_222124 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261213_222124 File exists...
+
+20261213_222124 ## Running script
+20261213_222124  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261213_222148
+20261213_222148
+Execution Return Code: 0
+20261213_222148
+-----------
+JOB SUCCESS
+-----------
+Start Time: 222124, End Time: 222148

@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261213_144320
+----------------------
+20261213_144320 ## Passed Parameter Values:
+20261213_144320 DOMAIN: operations
+20261213_144320 SUB_DOMAIN: logistics
+20261213_144320 USER_NAME: scheduler
+20261213_144320 TABLE_NAME: job_inventory_check
+20261213_144320 EXEC_SCOPE: PROD
+
+20261213_144320 ## Derived Variable Values:
+20261213_144320 STARTTIME: 144320
+20261213_144320 LOGDATE: 20261213_144320
+20261213_144320 JOB=job_inventory_check
+
+20261213_144320 ###############################################################
+20261213_144320 ### RUNNING INVENTORY CHECK SCRIPT
+20261213_144320 ###############################################################
+
+20261213_144320 ## Checking if script exists
+20261213_144320 Script File: /scripts/operations/logistics/job_inventory_check/job_inventory_check.sql
+20261213_144320 File exists...
+
+20261213_144320 ## Running script
+20261213_144320  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261213_144403
+20261213_144403
+Execution Return Code: 0
+20261213_144403
+-----------
+JOB SUCCESS
+-----------
+Start Time: 144320, End Time: 144403
