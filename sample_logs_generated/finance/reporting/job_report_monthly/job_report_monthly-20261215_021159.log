@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261215_021159
+----------------------
+20261215_021159 ## Passed Parameter Values:
+20261215_021159 DOMAIN: finance
+20261215_021159 SUB_DOMAIN: reporting
+20261215_021159 USER_NAME: accountant1
+20261215_021159 TABLE_NAME: job_report_monthly
+20261215_021159 EXEC_SCOPE: UAT
+
+20261215_021159 ## Derived Variable Values:
+20261215_021159 STARTTIME: 021159
+20261215_021159 LOGDATE: 20261215_021159
+20261215_021159 JOB=job_report_monthly
+
+20261215_021159 ###############################################################
+20261215_021159 ### RUNNING REPORT MONTHLY SCRIPT
+20261215_021159 ###############################################################
+
+20261215_021159 ## Checking if script exists
+20261215_021159 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261215_021159 File exists...
+
+20261215_021159 ## Running script
+20261215_021159  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261215_021215
+20261215_021215
+Execution Return Code: 0
+20261215_021215
+-----------
+JOB SUCCESS
+-----------
+Start Time: 021159, End Time: 021215

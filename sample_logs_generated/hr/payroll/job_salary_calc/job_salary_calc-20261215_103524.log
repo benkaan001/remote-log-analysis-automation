@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261215_103524
+----------------------
+20261215_103524 ## Passed Parameter Values:
+20261215_103524 DOMAIN: hr
+20261215_103524 SUB_DOMAIN: payroll
+20261215_103524 USER_NAME: recruiter1
+20261215_103524 TABLE_NAME: job_salary_calc
+20261215_103524 EXEC_SCOPE: UAT
+
+20261215_103524 ## Derived Variable Values:
+20261215_103524 STARTTIME: 103524
+20261215_103524 LOGDATE: 20261215_103524
+20261215_103524 JOB=job_salary_calc
+
+20261215_103524 ###############################################################
+20261215_103524 ### RUNNING SALARY CALC SCRIPT
+20261215_103524 ###############################################################
+
+20261215_103524 ## Checking if script exists
+20261215_103524 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261215_103524 File exists...
+
+20261215_103524 ## Running script
+20261215_103524  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Payroll report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261215_103612
+20261215_103612
+Execution Return Code: 2
+20261215_103612
+---------
+JOB ERROR
+---------
+Start Time: 103524, End Time: 103612

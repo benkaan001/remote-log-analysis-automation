@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261215_060144
+----------------------
+20261215_060144 ## Passed Parameter Values:
+20261215_060144 DOMAIN: operations
+20261215_060144 SUB_DOMAIN: scheduling
+20261215_060144 USER_NAME: logistics_manager
+20261215_060144 TABLE_NAME: job_maintenance_plan
+20261215_060144 EXEC_SCOPE: DEV
+
+20261215_060144 ## Derived Variable Values:
+20261215_060144 STARTTIME: 060144
+20261215_060144 LOGDATE: 20261215_060144
+20261215_060144 JOB=job_maintenance_plan
+
+20261215_060144 ###############################################################
+20261215_060144 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261215_060144 ###############################################################
+
+20261215_060144 ## Checking if script exists
+20261215_060144 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261215_060144 File exists...
+
+20261215_060144 ## Running script
+20261215_060144  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Required table not found in database.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261215_060219
+20261215_060219
+Execution Return Code: 8
+20261215_060219
+---------
+JOB ERROR
+---------
+Start Time: 060144, End Time: 060219

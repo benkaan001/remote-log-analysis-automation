@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261215_182116
+----------------------
+20261215_182116 ## Passed Parameter Values:
+20261215_182116 DOMAIN: hr
+20261215_182116 SUB_DOMAIN: payroll
+20261215_182116 USER_NAME: recruiter1
+20261215_182116 TABLE_NAME: job_tax_withhold
+20261215_182116 EXEC_SCOPE: TEST
+
+20261215_182116 ## Derived Variable Values:
+20261215_182116 STARTTIME: 182116
+20261215_182116 LOGDATE: 20261215_182116
+20261215_182116 JOB=job_tax_withhold
+
+20261215_182116 ###############################################################
+20261215_182116 ### RUNNING TAX WITHHOLD SCRIPT
+20261215_182116 ###############################################################
+
+20261215_182116 ## Checking if script exists
+20261215_182116 Script File: /scripts/hr/payroll/job_tax_withhold/job_tax_withhold.sql
+20261215_182116 File exists...
+
+20261215_182116 ## Running script
+20261215_182116  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261215_182214
+20261215_182214
+Execution Return Code: 0
+20261215_182214
+-----------
+JOB SUCCESS
+-----------
+Start Time: 182116, End Time: 182214

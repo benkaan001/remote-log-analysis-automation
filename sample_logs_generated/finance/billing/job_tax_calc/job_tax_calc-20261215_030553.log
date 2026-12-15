@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261215_030553
+----------------------
+20261215_030553 ## Passed Parameter Values:
+20261215_030553 DOMAIN: finance
+20261215_030553 SUB_DOMAIN: billing
+20261215_030553 USER_NAME: finance_admin
+20261215_030553 TABLE_NAME: job_tax_calc
+20261215_030553 EXEC_SCOPE: DEV
+
+20261215_030553 ## Derived Variable Values:
+20261215_030553 STARTTIME: 030553
+20261215_030553 LOGDATE: 20261215_030553
+20261215_030553 JOB=job_tax_calc
+
+20261215_030553 ###############################################################
+20261215_030553 ### RUNNING TAX CALC SCRIPT
+20261215_030553 ###############################################################
+
+20261215_030553 ## Checking if script exists
+20261215_030553 Script File: /scripts/finance/billing/job_tax_calc/job_tax_calc.sql
+20261215_030553 File exists...
+
+20261215_030553 ## Running script
+20261215_030553  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261215_030631
+20261215_030631
+Execution Return Code: 0
+20261215_030631
+-----------
+JOB SUCCESS
+-----------
+Start Time: 030553, End Time: 030631

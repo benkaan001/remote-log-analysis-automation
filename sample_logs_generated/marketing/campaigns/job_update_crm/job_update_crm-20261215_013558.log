@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261215_013558
+----------------------
+20261215_013558 ## Passed Parameter Values:
+20261215_013558 DOMAIN: marketing
+20261215_013558 SUB_DOMAIN: campaigns
+20261215_013558 USER_NAME: marketing_user1
+20261215_013558 TABLE_NAME: job_update_crm
+20261215_013558 EXEC_SCOPE: UAT
+
+20261215_013558 ## Derived Variable Values:
+20261215_013558 STARTTIME: 013558
+20261215_013558 LOGDATE: 20261215_013558
+20261215_013558 JOB=job_update_crm
+
+20261215_013558 ###############################################################
+20261215_013558 ### RUNNING UPDATE CRM SCRIPT
+20261215_013558 ###############################################################
+
+20261215_013558 ## Checking if script exists
+20261215_013558 Script File: /scripts/marketing/campaigns/job_update_crm/job_update_crm.sql
+20261215_013558 File exists...
+
+20261215_013558 ## Running script
+20261215_013558  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261215_013630
+20261215_013630
+Execution Return Code: 0
+20261215_013630
+-----------
+JOB SUCCESS
+-----------
+Start Time: 013558, End Time: 013630

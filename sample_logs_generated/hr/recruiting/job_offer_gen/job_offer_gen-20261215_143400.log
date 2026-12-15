@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261215_143400
+----------------------
+20261215_143400 ## Passed Parameter Values:
+20261215_143400 DOMAIN: hr
+20261215_143400 SUB_DOMAIN: recruiting
+20261215_143400 USER_NAME: payroll_admin
+20261215_143400 TABLE_NAME: job_offer_gen
+20261215_143400 EXEC_SCOPE: DEV
+
+20261215_143400 ## Derived Variable Values:
+20261215_143400 STARTTIME: 143400
+20261215_143400 LOGDATE: 20261215_143400
+20261215_143400 JOB=job_offer_gen
+
+20261215_143400 ###############################################################
+20261215_143400 ### RUNNING OFFER GEN SCRIPT
+20261215_143400 ###############################################################
+
+20261215_143400 ## Checking if script exists
+20261215_143400 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261215_143400 File exists...
+
+20261215_143400 ## Running script
+20261215_143400  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Invalid data format in source table.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261215_143430
+20261215_143430
+Execution Return Code: 4
+20261215_143430
+---------
+JOB ERROR
+---------
+Start Time: 143400, End Time: 143430

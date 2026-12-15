@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261215_212113
+----------------------
+20261215_212113 ## Passed Parameter Values:
+20261215_212113 DOMAIN: hr
+20261215_212113 SUB_DOMAIN: recruiting
+20261215_212113 USER_NAME: recruiter1
+20261215_212113 TABLE_NAME: job_interview_sched
+20261215_212113 EXEC_SCOPE: UAT
+
+20261215_212113 ## Derived Variable Values:
+20261215_212113 STARTTIME: 212113
+20261215_212113 LOGDATE: 20261215_212113
+20261215_212113 JOB=job_interview_sched
+
+20261215_212113 ###############################################################
+20261215_212113 ### RUNNING INTERVIEW SCHED SCRIPT
+20261215_212113 ###############################################################
+
+20261215_212113 ## Checking if script exists
+20261215_212113 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261215_212113 File exists...
+
+20261215_212113 ## Running script
+20261215_212113  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Performance warning: Query execution exceeded threshold.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261215_212205
+20261215_212205
+Execution Return Code: 1
+20261215_212205
+---------
+JOB ERROR
+---------
+Start Time: 212113, End Time: 212205

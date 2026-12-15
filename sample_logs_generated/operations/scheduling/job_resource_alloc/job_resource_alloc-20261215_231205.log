@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261215_231205
+----------------------
+20261215_231205 ## Passed Parameter Values:
+20261215_231205 DOMAIN: operations
+20261215_231205 SUB_DOMAIN: scheduling
+20261215_231205 USER_NAME: ops_user1
+20261215_231205 TABLE_NAME: job_resource_alloc
+20261215_231205 EXEC_SCOPE: UAT
+
+20261215_231205 ## Derived Variable Values:
+20261215_231205 STARTTIME: 231205
+20261215_231205 LOGDATE: 20261215_231205
+20261215_231205 JOB=job_resource_alloc
+
+20261215_231205 ###############################################################
+20261215_231205 ### RUNNING RESOURCE ALLOC SCRIPT
+20261215_231205 ###############################################################
+
+20261215_231205 ## Checking if script exists
+20261215_231205 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261215_231205 File exists...
+
+20261215_231205 ## Running script
+20261215_231205  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261215_231239
+20261215_231239
+Execution Return Code: 0
+20261215_231239
+-----------
+JOB SUCCESS
+-----------
+Start Time: 231205, End Time: 231239
