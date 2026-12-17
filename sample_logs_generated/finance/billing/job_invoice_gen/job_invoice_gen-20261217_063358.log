@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261217_063358
+----------------------
+20261217_063358 ## Passed Parameter Values:
+20261217_063358 DOMAIN: finance
+20261217_063358 SUB_DOMAIN: billing
+20261217_063358 USER_NAME: finance_user1
+20261217_063358 TABLE_NAME: job_invoice_gen
+20261217_063358 EXEC_SCOPE: TEST
+
+20261217_063358 ## Derived Variable Values:
+20261217_063358 STARTTIME: 063358
+20261217_063358 LOGDATE: 20261217_063358
+20261217_063358 JOB=job_invoice_gen
+
+20261217_063358 ###############################################################
+20261217_063358 ### RUNNING INVOICE GEN SCRIPT
+20261217_063358 ###############################################################
+
+20261217_063358 ## Checking if script exists
+20261217_063358 Script File: /scripts/finance/billing/job_invoice_gen/job_invoice_gen.sql
+20261217_063358 File exists...
+
+20261217_063358 ## Running script
+20261217_063358  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Script completed with warnings: Missing optional parameters.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_063442
+20261217_063442
+Execution Return Code: 1
+20261217_063442
+---------
+JOB ERROR
+---------
+Start Time: 063358, End Time: 063442

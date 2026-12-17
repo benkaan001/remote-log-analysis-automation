@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261217_094806
+----------------------
+20261217_094806 ## Passed Parameter Values:
+20261217_094806 DOMAIN: hr
+20261217_094806 SUB_DOMAIN: recruiting
+20261217_094806 USER_NAME: recruiter1
+20261217_094806 TABLE_NAME: job_offer_gen
+20261217_094806 EXEC_SCOPE: UAT
+
+20261217_094806 ## Derived Variable Values:
+20261217_094806 STARTTIME: 094806
+20261217_094806 LOGDATE: 20261217_094806
+20261217_094806 JOB=job_offer_gen
+
+20261217_094806 ###############################################################
+20261217_094806 ### RUNNING OFFER GEN SCRIPT
+20261217_094806 ###############################################################
+
+20261217_094806 ## Checking if script exists
+20261217_094806 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261217_094806 File exists...
+
+20261217_094806 ## Running script
+20261217_094806  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Recruiting generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_094853
+20261217_094853
+Execution Return Code: 1
+20261217_094853
+---------
+JOB ERROR
+---------
+Start Time: 094806, End Time: 094853

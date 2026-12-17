@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261217_193544
+----------------------
+20261217_193544 ## Passed Parameter Values:
+20261217_193544 DOMAIN: marketing
+20261217_193544 SUB_DOMAIN: campaigns
+20261217_193544 USER_NAME: marketing_user1
+20261217_193544 TABLE_NAME: job_segment_users
+20261217_193544 EXEC_SCOPE: DEV
+
+20261217_193544 ## Derived Variable Values:
+20261217_193544 STARTTIME: 193544
+20261217_193544 LOGDATE: 20261217_193544
+20261217_193544 JOB=job_segment_users
+
+20261217_193544 ###############################################################
+20261217_193544 ### RUNNING SEGMENT USERS SCRIPT
+20261217_193544 ###############################################################
+
+20261217_193544 ## Checking if script exists
+20261217_193544 Script File: /scripts/marketing/campaigns/job_segment_users/job_segment_users.sql
+20261217_193544 File exists...
+
+20261217_193544 ## Running script
+20261217_193544  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: CRM update failed: API authentication error.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_193639
+20261217_193639
+Execution Return Code: 1
+20261217_193639
+---------
+JOB ERROR
+---------
+Start Time: 193544, End Time: 193639

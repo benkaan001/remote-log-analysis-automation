@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261217_124347
+----------------------
+20261217_124347 ## Passed Parameter Values:
+20261217_124347 DOMAIN: marketing
+20261217_124347 SUB_DOMAIN: analytics
+20261217_124347 USER_NAME: analyst1
+20261217_124347 TABLE_NAME: job_conversion_rate
+20261217_124347 EXEC_SCOPE: PROD
+
+20261217_124347 ## Derived Variable Values:
+20261217_124347 STARTTIME: 124347
+20261217_124347 LOGDATE: 20261217_124347
+20261217_124347 JOB=job_conversion_rate
+
+20261217_124347 ###############################################################
+20261217_124347 ### RUNNING CONVERSION RATE SCRIPT
+20261217_124347 ###############################################################
+
+20261217_124347 ## Checking if script exists
+20261217_124347 Script File: /scripts/marketing/analytics/job_conversion_rate/job_conversion_rate.sql
+20261217_124347 File exists...
+
+20261217_124347 ## Running script
+20261217_124347  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Conversion calculation error: Missing funnel stage data.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261217_124424
+20261217_124424
+Execution Return Code: 4
+20261217_124424
+---------
+JOB ERROR
+---------
+Start Time: 124347, End Time: 124424

@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261217_105431
+----------------------
+20261217_105431 ## Passed Parameter Values:
+20261217_105431 DOMAIN: operations
+20261217_105431 SUB_DOMAIN: scheduling
+20261217_105431 USER_NAME: logistics_manager
+20261217_105431 TABLE_NAME: job_resource_alloc
+20261217_105431 EXEC_SCOPE: TEST
+
+20261217_105431 ## Derived Variable Values:
+20261217_105431 STARTTIME: 105431
+20261217_105431 LOGDATE: 20261217_105431
+20261217_105431 JOB=job_resource_alloc
+
+20261217_105431 ###############################################################
+20261217_105431 ### RUNNING RESOURCE ALLOC SCRIPT
+20261217_105431 ###############################################################
+
+20261217_105431 ## Checking if script exists
+20261217_105431 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261217_105431 File exists...
+
+20261217_105431 ## Running script
+20261217_105431  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Warning: Some metrics might be incomplete due to data latency.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_105452
+20261217_105452
+Execution Return Code: 1
+20261217_105452
+---------
+JOB ERROR
+---------
+Start Time: 105431, End Time: 105452

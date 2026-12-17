@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261217_142741
+----------------------
+20261217_142741 ## Passed Parameter Values:
+20261217_142741 DOMAIN: marketing
+20261217_142741 SUB_DOMAIN: analytics
+20261217_142741 USER_NAME: analyst1
+20261217_142741 TABLE_NAME: job_web_traffic
+20261217_142741 EXEC_SCOPE: DEV
+
+20261217_142741 ## Derived Variable Values:
+20261217_142741 STARTTIME: 142741
+20261217_142741 LOGDATE: 20261217_142741
+20261217_142741 JOB=job_web_traffic
+
+20261217_142741 ###############################################################
+20261217_142741 ### RUNNING WEB TRAFFIC SCRIPT
+20261217_142741 ###############################################################
+
+20261217_142741 ## Checking if script exists
+20261217_142741 Script File: /scripts/marketing/analytics/job_web_traffic/job_web_traffic.sql
+20261217_142741 File exists...
+
+20261217_142741 ## Running script
+20261217_142741  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: ROI calculation failed: Revenue data unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_142840
+20261217_142840
+Execution Return Code: 1
+20261217_142840
+---------
+JOB ERROR
+---------
+Start Time: 142741, End Time: 142840

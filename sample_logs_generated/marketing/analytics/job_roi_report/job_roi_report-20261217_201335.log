@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261217_201335
+----------------------
+20261217_201335 ## Passed Parameter Values:
+20261217_201335 DOMAIN: marketing
+20261217_201335 SUB_DOMAIN: analytics
+20261217_201335 USER_NAME: analyst1
+20261217_201335 TABLE_NAME: job_roi_report
+20261217_201335 EXEC_SCOPE: DEV
+
+20261217_201335 ## Derived Variable Values:
+20261217_201335 STARTTIME: 201335
+20261217_201335 LOGDATE: 20261217_201335
+20261217_201335 JOB=job_roi_report
+
+20261217_201335 ###############################################################
+20261217_201335 ### RUNNING ROI REPORT SCRIPT
+20261217_201335 ###############################################################
+
+20261217_201335 ## Checking if script exists
+20261217_201335 Script File: /scripts/marketing/analytics/job_roi_report/job_roi_report.sql
+20261217_201335 File exists...
+
+20261217_201335 ## Running script
+20261217_201335  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261217_201416
+20261217_201416
+Execution Return Code: 0
+20261217_201416
+-----------
+JOB SUCCESS
+-----------
+Start Time: 201335, End Time: 201416

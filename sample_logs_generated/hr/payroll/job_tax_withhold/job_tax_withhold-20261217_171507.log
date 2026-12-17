@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261217_171507
+----------------------
+20261217_171507 ## Passed Parameter Values:
+20261217_171507 DOMAIN: hr
+20261217_171507 SUB_DOMAIN: payroll
+20261217_171507 USER_NAME: recruiter1
+20261217_171507 TABLE_NAME: job_tax_withhold
+20261217_171507 EXEC_SCOPE: TEST
+
+20261217_171507 ## Derived Variable Values:
+20261217_171507 STARTTIME: 171507
+20261217_171507 LOGDATE: 20261217_171507
+20261217_171507 JOB=job_tax_withhold
+
+20261217_171507 ###############################################################
+20261217_171507 ### RUNNING TAX WITHHOLD SCRIPT
+20261217_171507 ###############################################################
+
+20261217_171507 ## Checking if script exists
+20261217_171507 Script File: /scripts/hr/payroll/job_tax_withhold/job_tax_withhold.sql
+20261217_171507 File exists...
+
+20261217_171507 ## Running script
+20261217_171507  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Payroll aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261217_171519
+20261217_171519
+Execution Return Code: 2
+20261217_171519
+---------
+JOB ERROR
+---------
+Start Time: 171507, End Time: 171519

@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261217_215858
+----------------------
+20261217_215858 ## Passed Parameter Values:
+20261217_215858 DOMAIN: operations
+20261217_215858 SUB_DOMAIN: logistics
+20261217_215858 USER_NAME: scheduler
+20261217_215858 TABLE_NAME: job_inventory_check
+20261217_215858 EXEC_SCOPE: UAT
+
+20261217_215858 ## Derived Variable Values:
+20261217_215858 STARTTIME: 215858
+20261217_215858 LOGDATE: 20261217_215858
+20261217_215858 JOB=job_inventory_check
+
+20261217_215858 ###############################################################
+20261217_215858 ### RUNNING INVENTORY CHECK SCRIPT
+20261217_215858 ###############################################################
+
+20261217_215858 ## Checking if script exists
+20261217_215858 Script File: /scripts/operations/logistics/job_inventory_check/job_inventory_check.sql
+20261217_215858 File exists...
+
+20261217_215858 ## Running script
+20261217_215858  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Logistics generation failed: Invalid customer account.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261217_215956
+20261217_215956
+Execution Return Code: 8
+20261217_215956
+---------
+JOB ERROR
+---------
+Start Time: 215858, End Time: 215956

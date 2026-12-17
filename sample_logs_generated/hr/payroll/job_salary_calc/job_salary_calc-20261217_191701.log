@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261217_191701
+----------------------
+20261217_191701 ## Passed Parameter Values:
+20261217_191701 DOMAIN: hr
+20261217_191701 SUB_DOMAIN: payroll
+20261217_191701 USER_NAME: hr_user1
+20261217_191701 TABLE_NAME: job_salary_calc
+20261217_191701 EXEC_SCOPE: DEV
+
+20261217_191701 ## Derived Variable Values:
+20261217_191701 STARTTIME: 191701
+20261217_191701 LOGDATE: 20261217_191701
+20261217_191701 JOB=job_salary_calc
+
+20261217_191701 ###############################################################
+20261217_191701 ### RUNNING SALARY CALC SCRIPT
+20261217_191701 ###############################################################
+
+20261217_191701 ## Checking if script exists
+20261217_191701 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261217_191701 File exists...
+
+20261217_191701 ## Running script
+20261217_191701  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Analysis completed with no issues.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261217_191801
+20261217_191801
+Execution Return Code: 0
+20261217_191801
+-----------
+JOB SUCCESS
+-----------
+Start Time: 191701, End Time: 191801

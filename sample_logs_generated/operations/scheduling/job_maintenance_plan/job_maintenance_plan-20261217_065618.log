@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261217_065618
+----------------------
+20261217_065618 ## Passed Parameter Values:
+20261217_065618 DOMAIN: operations
+20261217_065618 SUB_DOMAIN: scheduling
+20261217_065618 USER_NAME: scheduler
+20261217_065618 TABLE_NAME: job_maintenance_plan
+20261217_065618 EXEC_SCOPE: TEST
+
+20261217_065618 ## Derived Variable Values:
+20261217_065618 STARTTIME: 065618
+20261217_065618 LOGDATE: 20261217_065618
+20261217_065618 JOB=job_maintenance_plan
+
+20261217_065618 ###############################################################
+20261217_065618 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261217_065618 ###############################################################
+
+20261217_065618 ## Checking if script exists
+20261217_065618 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261217_065618 File exists...
+
+20261217_065618 ## Running script
+20261217_065618  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Scheduling aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_065630
+20261217_065630
+Execution Return Code: 1
+20261217_065630
+---------
+JOB ERROR
+---------
+Start Time: 065618, End Time: 065630

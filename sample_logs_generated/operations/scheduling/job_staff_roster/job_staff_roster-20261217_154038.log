@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261217_154038
+----------------------
+20261217_154038 ## Passed Parameter Values:
+20261217_154038 DOMAIN: operations
+20261217_154038 SUB_DOMAIN: scheduling
+20261217_154038 USER_NAME: logistics_manager
+20261217_154038 TABLE_NAME: job_staff_roster
+20261217_154038 EXEC_SCOPE: DEV
+
+20261217_154038 ## Derived Variable Values:
+20261217_154038 STARTTIME: 154038
+20261217_154038 LOGDATE: 20261217_154038
+20261217_154038 JOB=job_staff_roster
+
+20261217_154038 ###############################################################
+20261217_154038 ### RUNNING STAFF ROSTER SCRIPT
+20261217_154038 ###############################################################
+
+20261217_154038 ## Checking if script exists
+20261217_154038 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261217_154038 File exists...
+
+20261217_154038 ## Running script
+20261217_154038  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Scheduling report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_154058
+20261217_154058
+Execution Return Code: 1
+20261217_154058
+---------
+JOB ERROR
+---------
+Start Time: 154038, End Time: 154058

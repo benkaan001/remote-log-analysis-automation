@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261217_224129
+----------------------
+20261217_224129 ## Passed Parameter Values:
+20261217_224129 DOMAIN: finance
+20261217_224129 SUB_DOMAIN: billing
+20261217_224129 USER_NAME: finance_admin
+20261217_224129 TABLE_NAME: job_payment_proc
+20261217_224129 EXEC_SCOPE: PROD
+
+20261217_224129 ## Derived Variable Values:
+20261217_224129 STARTTIME: 224129
+20261217_224129 LOGDATE: 20261217_224129
+20261217_224129 JOB=job_payment_proc
+
+20261217_224129 ###############################################################
+20261217_224129 ### RUNNING PAYMENT PROC SCRIPT
+20261217_224129 ###############################################################
+
+20261217_224129 ## Checking if script exists
+20261217_224129 Script File: /scripts/finance/billing/job_payment_proc/job_payment_proc.sql
+20261217_224129 File exists...
+
+20261217_224129 ## Running script
+20261217_224129  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Tax calculation failed: Missing tax rate for region.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261217_224225
+20261217_224225
+Execution Return Code: 1
+20261217_224225
+---------
+JOB ERROR
+---------
+Start Time: 224129, End Time: 224225

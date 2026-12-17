@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261217_010244
+----------------------
+20261217_010244 ## Passed Parameter Values:
+20261217_010244 DOMAIN: finance
+20261217_010244 SUB_DOMAIN: reporting
+20261217_010244 USER_NAME: finance_user1
+20261217_010244 TABLE_NAME: job_report_weekly
+20261217_010244 EXEC_SCOPE: DEV
+
+20261217_010244 ## Derived Variable Values:
+20261217_010244 STARTTIME: 010244
+20261217_010244 LOGDATE: 20261217_010244
+20261217_010244 JOB=job_report_weekly
+
+20261217_010244 ###############################################################
+20261217_010244 ### RUNNING REPORT WEEKLY SCRIPT
+20261217_010244 ###############################################################
+
+20261217_010244 ## Checking if script exists
+20261217_010244 Script File: /scripts/finance/reporting/job_report_weekly/job_report_weekly.sql
+20261217_010244 File exists...
+
+20261217_010244 ## Running script
+20261217_010244  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Configuration warning: Using default settings due to missing config.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261217_010323
+20261217_010323
+Execution Return Code: 2
+20261217_010323
+---------
+JOB ERROR
+---------
+Start Time: 010244, End Time: 010323
