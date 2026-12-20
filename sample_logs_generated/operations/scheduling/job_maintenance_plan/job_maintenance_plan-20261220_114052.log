@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261220_114052
+----------------------
+20261220_114052 ## Passed Parameter Values:
+20261220_114052 DOMAIN: operations
+20261220_114052 SUB_DOMAIN: scheduling
+20261220_114052 USER_NAME: scheduler
+20261220_114052 TABLE_NAME: job_maintenance_plan
+20261220_114052 EXEC_SCOPE: UAT
+
+20261220_114052 ## Derived Variable Values:
+20261220_114052 STARTTIME: 114052
+20261220_114052 LOGDATE: 20261220_114052
+20261220_114052 JOB=job_maintenance_plan
+
+20261220_114052 ###############################################################
+20261220_114052 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261220_114052 ###############################################################
+
+20261220_114052 ## Checking if script exists
+20261220_114052 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261220_114052 File exists...
+
+20261220_114052 ## Running script
+20261220_114052  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_114059
+20261220_114059
+Execution Return Code: 0
+20261220_114059
+-----------
+JOB SUCCESS
+-----------
+Start Time: 114052, End Time: 114059

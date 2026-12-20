@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261220_070112
+----------------------
+20261220_070112 ## Passed Parameter Values:
+20261220_070112 DOMAIN: operations
+20261220_070112 SUB_DOMAIN: logistics
+20261220_070112 USER_NAME: ops_user1
+20261220_070112 TABLE_NAME: job_warehouse_mgmt
+20261220_070112 EXEC_SCOPE: PROD
+
+20261220_070112 ## Derived Variable Values:
+20261220_070112 STARTTIME: 070112
+20261220_070112 LOGDATE: 20261220_070112
+20261220_070112 JOB=job_warehouse_mgmt
+
+20261220_070112 ###############################################################
+20261220_070112 ### RUNNING WAREHOUSE MGMT SCRIPT
+20261220_070112 ###############################################################
+
+20261220_070112 ## Checking if script exists
+20261220_070112 Script File: /scripts/operations/logistics/job_warehouse_mgmt/job_warehouse_mgmt.sql
+20261220_070112 File exists...
+
+20261220_070112 ## Running script
+20261220_070112  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_070211
+20261220_070211
+Execution Return Code: 0
+20261220_070211
+-----------
+JOB SUCCESS
+-----------
+Start Time: 070112, End Time: 070211

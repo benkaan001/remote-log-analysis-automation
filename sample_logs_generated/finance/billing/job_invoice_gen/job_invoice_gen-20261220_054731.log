@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261220_054731
+----------------------
+20261220_054731 ## Passed Parameter Values:
+20261220_054731 DOMAIN: finance
+20261220_054731 SUB_DOMAIN: billing
+20261220_054731 USER_NAME: finance_user1
+20261220_054731 TABLE_NAME: job_invoice_gen
+20261220_054731 EXEC_SCOPE: DEV
+
+20261220_054731 ## Derived Variable Values:
+20261220_054731 STARTTIME: 054731
+20261220_054731 LOGDATE: 20261220_054731
+20261220_054731 JOB=job_invoice_gen
+
+20261220_054731 ###############################################################
+20261220_054731 ### RUNNING INVOICE GEN SCRIPT
+20261220_054731 ###############################################################
+
+20261220_054731 ## Checking if script exists
+20261220_054731 Script File: /scripts/finance/billing/job_invoice_gen/job_invoice_gen.sql
+20261220_054731 File exists...
+
+20261220_054731 ## Running script
+20261220_054731  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_054757
+20261220_054757
+Execution Return Code: 0
+20261220_054757
+-----------
+JOB SUCCESS
+-----------
+Start Time: 054731, End Time: 054757

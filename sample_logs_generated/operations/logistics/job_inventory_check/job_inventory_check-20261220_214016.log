@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261220_214016
+----------------------
+20261220_214016 ## Passed Parameter Values:
+20261220_214016 DOMAIN: operations
+20261220_214016 SUB_DOMAIN: logistics
+20261220_214016 USER_NAME: scheduler
+20261220_214016 TABLE_NAME: job_inventory_check
+20261220_214016 EXEC_SCOPE: DEV
+
+20261220_214016 ## Derived Variable Values:
+20261220_214016 STARTTIME: 214016
+20261220_214016 LOGDATE: 20261220_214016
+20261220_214016 JOB=job_inventory_check
+
+20261220_214016 ###############################################################
+20261220_214016 ### RUNNING INVENTORY CHECK SCRIPT
+20261220_214016 ###############################################################
+
+20261220_214016 ## Checking if script exists
+20261220_214016 Script File: /scripts/operations/logistics/job_inventory_check/job_inventory_check.sql
+20261220_214016 File exists...
+
+20261220_214016 ## Running script
+20261220_214016  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_214100
+20261220_214100
+Execution Return Code: 0
+20261220_214100
+-----------
+JOB SUCCESS
+-----------
+Start Time: 214016, End Time: 214100

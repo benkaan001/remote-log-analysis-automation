@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261220_053241
+----------------------
+20261220_053241 ## Passed Parameter Values:
+20261220_053241 DOMAIN: marketing
+20261220_053241 SUB_DOMAIN: campaigns
+20261220_053241 USER_NAME: campaign_manager
+20261220_053241 TABLE_NAME: job_email_blast
+20261220_053241 EXEC_SCOPE: DEV
+
+20261220_053241 ## Derived Variable Values:
+20261220_053241 STARTTIME: 053241
+20261220_053241 LOGDATE: 20261220_053241
+20261220_053241 JOB=job_email_blast
+
+20261220_053241 ###############################################################
+20261220_053241 ### RUNNING EMAIL BLAST SCRIPT
+20261220_053241 ###############################################################
+
+20261220_053241 ## Checking if script exists
+20261220_053241 Script File: /scripts/marketing/campaigns/job_email_blast/job_email_blast.sql
+20261220_053241 File exists...
+
+20261220_053241 ## Running script
+20261220_053241  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_053336
+20261220_053336
+Execution Return Code: 0
+20261220_053336
+-----------
+JOB SUCCESS
+-----------
+Start Time: 053241, End Time: 053336

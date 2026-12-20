@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261220_074221
+----------------------
+20261220_074221 ## Passed Parameter Values:
+20261220_074221 DOMAIN: marketing
+20261220_074221 SUB_DOMAIN: campaigns
+20261220_074221 USER_NAME: campaign_manager
+20261220_074221 TABLE_NAME: job_segment_users
+20261220_074221 EXEC_SCOPE: TEST
+
+20261220_074221 ## Derived Variable Values:
+20261220_074221 STARTTIME: 074221
+20261220_074221 LOGDATE: 20261220_074221
+20261220_074221 JOB=job_segment_users
+
+20261220_074221 ###############################################################
+20261220_074221 ### RUNNING SEGMENT USERS SCRIPT
+20261220_074221 ###############################################################
+
+20261220_074221 ## Checking if script exists
+20261220_074221 Script File: /scripts/marketing/campaigns/job_segment_users/job_segment_users.sql
+20261220_074221 File exists...
+
+20261220_074221 ## Running script
+20261220_074221  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Email blast failed: SMTP server connection error.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261220_074300
+20261220_074300
+Execution Return Code: 4
+20261220_074300
+---------
+JOB ERROR
+---------
+Start Time: 074221, End Time: 074300

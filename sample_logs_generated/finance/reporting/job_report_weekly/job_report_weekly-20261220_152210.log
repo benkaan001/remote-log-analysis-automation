@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261220_152210
+----------------------
+20261220_152210 ## Passed Parameter Values:
+20261220_152210 DOMAIN: finance
+20261220_152210 SUB_DOMAIN: reporting
+20261220_152210 USER_NAME: accountant1
+20261220_152210 TABLE_NAME: job_report_weekly
+20261220_152210 EXEC_SCOPE: DEV
+
+20261220_152210 ## Derived Variable Values:
+20261220_152210 STARTTIME: 152210
+20261220_152210 LOGDATE: 20261220_152210
+20261220_152210 JOB=job_report_weekly
+
+20261220_152210 ###############################################################
+20261220_152210 ### RUNNING REPORT WEEKLY SCRIPT
+20261220_152210 ###############################################################
+
+20261220_152210 ## Checking if script exists
+20261220_152210 Script File: /scripts/finance/reporting/job_report_weekly/job_report_weekly.sql
+20261220_152210 File exists...
+
+20261220_152210 ## Running script
+20261220_152210  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_152219
+20261220_152219
+Execution Return Code: 0
+20261220_152219
+-----------
+JOB SUCCESS
+-----------
+Start Time: 152210, End Time: 152219

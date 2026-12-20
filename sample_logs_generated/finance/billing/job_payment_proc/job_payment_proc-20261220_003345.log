@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261220_003345
+----------------------
+20261220_003345 ## Passed Parameter Values:
+20261220_003345 DOMAIN: finance
+20261220_003345 SUB_DOMAIN: billing
+20261220_003345 USER_NAME: finance_user1
+20261220_003345 TABLE_NAME: job_payment_proc
+20261220_003345 EXEC_SCOPE: DEV
+
+20261220_003345 ## Derived Variable Values:
+20261220_003345 STARTTIME: 003345
+20261220_003345 LOGDATE: 20261220_003345
+20261220_003345 JOB=job_payment_proc
+
+20261220_003345 ###############################################################
+20261220_003345 ### RUNNING PAYMENT PROC SCRIPT
+20261220_003345 ###############################################################
+
+20261220_003345 ## Checking if script exists
+20261220_003345 Script File: /scripts/finance/billing/job_payment_proc/job_payment_proc.sql
+20261220_003345 File exists...
+
+20261220_003345 ## Running script
+20261220_003345  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_003417
+20261220_003417
+Execution Return Code: 0
+20261220_003417
+-----------
+JOB SUCCESS
+-----------
+Start Time: 003345, End Time: 003417

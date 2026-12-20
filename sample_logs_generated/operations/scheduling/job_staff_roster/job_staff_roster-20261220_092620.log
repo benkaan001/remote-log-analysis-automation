@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261220_092620
+----------------------
+20261220_092620 ## Passed Parameter Values:
+20261220_092620 DOMAIN: operations
+20261220_092620 SUB_DOMAIN: scheduling
+20261220_092620 USER_NAME: scheduler
+20261220_092620 TABLE_NAME: job_staff_roster
+20261220_092620 EXEC_SCOPE: DEV
+
+20261220_092620 ## Derived Variable Values:
+20261220_092620 STARTTIME: 092620
+20261220_092620 LOGDATE: 20261220_092620
+20261220_092620 JOB=job_staff_roster
+
+20261220_092620 ###############################################################
+20261220_092620 ### RUNNING STAFF ROSTER SCRIPT
+20261220_092620 ###############################################################
+
+20261220_092620 ## Checking if script exists
+20261220_092620 Script File: /scripts/operations/scheduling/job_staff_roster/job_staff_roster.sql
+20261220_092620 File exists...
+
+20261220_092620 ## Running script
+20261220_092620  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261220_092704
+20261220_092704
+Execution Return Code: 0
+20261220_092704
+-----------
+JOB SUCCESS
+-----------
+Start Time: 092620, End Time: 092704

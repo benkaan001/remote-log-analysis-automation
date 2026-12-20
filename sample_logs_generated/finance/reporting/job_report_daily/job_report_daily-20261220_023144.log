@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261220_023144
+----------------------
+20261220_023144 ## Passed Parameter Values:
+20261220_023144 DOMAIN: finance
+20261220_023144 SUB_DOMAIN: reporting
+20261220_023144 USER_NAME: finance_admin
+20261220_023144 TABLE_NAME: job_report_daily
+20261220_023144 EXEC_SCOPE: PROD
+
+20261220_023144 ## Derived Variable Values:
+20261220_023144 STARTTIME: 023144
+20261220_023144 LOGDATE: 20261220_023144
+20261220_023144 JOB=job_report_daily
+
+20261220_023144 ###############################################################
+20261220_023144 ### RUNNING REPORT DAILY SCRIPT
+20261220_023144 ###############################################################
+
+20261220_023144 ## Checking if script exists
+20261220_023144 Script File: /scripts/finance/reporting/job_report_daily/job_report_daily.sql
+20261220_023144 File exists...
+
+20261220_023144 ## Running script
+20261220_023144  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Weekly report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261220_023215
+20261220_023215
+Execution Return Code: 8
+20261220_023215
+---------
+JOB ERROR
+---------
+Start Time: 023144, End Time: 023215

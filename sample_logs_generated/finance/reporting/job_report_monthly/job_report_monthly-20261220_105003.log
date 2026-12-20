@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261220_105003
+----------------------
+20261220_105003 ## Passed Parameter Values:
+20261220_105003 DOMAIN: finance
+20261220_105003 SUB_DOMAIN: reporting
+20261220_105003 USER_NAME: accountant1
+20261220_105003 TABLE_NAME: job_report_monthly
+20261220_105003 EXEC_SCOPE: UAT
+
+20261220_105003 ## Derived Variable Values:
+20261220_105003 STARTTIME: 105003
+20261220_105003 LOGDATE: 20261220_105003
+20261220_105003 JOB=job_report_monthly
+
+20261220_105003 ###############################################################
+20261220_105003 ### RUNNING REPORT MONTHLY SCRIPT
+20261220_105003 ###############################################################
+
+20261220_105003 ## Checking if script exists
+20261220_105003 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261220_105003 File exists...
+
+20261220_105003 ## Running script
+20261220_105003  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Report generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261220_105052
+20261220_105052
+Execution Return Code: 8
+20261220_105052
+---------
+JOB ERROR
+---------
+Start Time: 105003, End Time: 105052

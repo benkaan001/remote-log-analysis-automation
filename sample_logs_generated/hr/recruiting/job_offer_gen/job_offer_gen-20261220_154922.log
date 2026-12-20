@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261220_154922
+----------------------
+20261220_154922 ## Passed Parameter Values:
+20261220_154922 DOMAIN: hr
+20261220_154922 SUB_DOMAIN: recruiting
+20261220_154922 USER_NAME: recruiter1
+20261220_154922 TABLE_NAME: job_offer_gen
+20261220_154922 EXEC_SCOPE: UAT
+
+20261220_154922 ## Derived Variable Values:
+20261220_154922 STARTTIME: 154922
+20261220_154922 LOGDATE: 20261220_154922
+20261220_154922 JOB=job_offer_gen
+
+20261220_154922 ###############################################################
+20261220_154922 ### RUNNING OFFER GEN SCRIPT
+20261220_154922 ###############################################################
+
+20261220_154922 ## Checking if script exists
+20261220_154922 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261220_154922 File exists...
+
+20261220_154922 ## Running script
+20261220_154922  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Required table not found in database.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261220_155016
+20261220_155016
+Execution Return Code: 8
+20261220_155016
+---------
+JOB ERROR
+---------
+Start Time: 154922, End Time: 155016
