@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261222_102736
+----------------------
+20261222_102736 ## Passed Parameter Values:
+20261222_102736 DOMAIN: hr
+20261222_102736 SUB_DOMAIN: payroll
+20261222_102736 USER_NAME: recruiter1
+20261222_102736 TABLE_NAME: job_bonus_process
+20261222_102736 EXEC_SCOPE: DEV
+
+20261222_102736 ## Derived Variable Values:
+20261222_102736 STARTTIME: 102736
+20261222_102736 LOGDATE: 20261222_102736
+20261222_102736 JOB=job_bonus_process
+
+20261222_102736 ###############################################################
+20261222_102736 ### RUNNING BONUS PROCESS SCRIPT
+20261222_102736 ###############################################################
+
+20261222_102736 ## Checking if script exists
+20261222_102736 Script File: /scripts/hr/payroll/job_bonus_process/job_bonus_process.sql
+20261222_102736 File exists...
+
+20261222_102736 ## Running script
+20261222_102736  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_102832
+20261222_102832
+Execution Return Code: 0
+20261222_102832
+-----------
+JOB SUCCESS
+-----------
+Start Time: 102736, End Time: 102832

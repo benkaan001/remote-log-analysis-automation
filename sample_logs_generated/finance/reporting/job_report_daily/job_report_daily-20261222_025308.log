@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261222_025308
+----------------------
+20261222_025308 ## Passed Parameter Values:
+20261222_025308 DOMAIN: finance
+20261222_025308 SUB_DOMAIN: reporting
+20261222_025308 USER_NAME: finance_user1
+20261222_025308 TABLE_NAME: job_report_daily
+20261222_025308 EXEC_SCOPE: PROD
+
+20261222_025308 ## Derived Variable Values:
+20261222_025308 STARTTIME: 025308
+20261222_025308 LOGDATE: 20261222_025308
+20261222_025308 JOB=job_report_daily
+
+20261222_025308 ###############################################################
+20261222_025308 ### RUNNING REPORT DAILY SCRIPT
+20261222_025308 ###############################################################
+
+20261222_025308 ## Checking if script exists
+20261222_025308 Script File: /scripts/finance/reporting/job_report_daily/job_report_daily.sql
+20261222_025308 File exists...
+
+20261222_025308 ## Running script
+20261222_025308  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_025402
+20261222_025402
+Execution Return Code: 0
+20261222_025402
+-----------
+JOB SUCCESS
+-----------
+Start Time: 025308, End Time: 025402

@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261222_145108
+----------------------
+20261222_145108 ## Passed Parameter Values:
+20261222_145108 DOMAIN: marketing
+20261222_145108 SUB_DOMAIN: campaigns
+20261222_145108 USER_NAME: analyst1
+20261222_145108 TABLE_NAME: job_update_crm
+20261222_145108 EXEC_SCOPE: PROD
+
+20261222_145108 ## Derived Variable Values:
+20261222_145108 STARTTIME: 145108
+20261222_145108 LOGDATE: 20261222_145108
+20261222_145108 JOB=job_update_crm
+
+20261222_145108 ###############################################################
+20261222_145108 ### RUNNING UPDATE CRM SCRIPT
+20261222_145108 ###############################################################
+
+20261222_145108 ## Checking if script exists
+20261222_145108 Script File: /scripts/marketing/campaigns/job_update_crm/job_update_crm.sql
+20261222_145108 File exists...
+
+20261222_145108 ## Running script
+20261222_145108  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_145205
+20261222_145205
+Execution Return Code: 0
+20261222_145205
+-----------
+JOB SUCCESS
+-----------
+Start Time: 145108, End Time: 145205

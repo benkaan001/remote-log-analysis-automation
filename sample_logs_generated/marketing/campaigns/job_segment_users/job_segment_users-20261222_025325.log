@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261222_025325
+----------------------
+20261222_025325 ## Passed Parameter Values:
+20261222_025325 DOMAIN: marketing
+20261222_025325 SUB_DOMAIN: campaigns
+20261222_025325 USER_NAME: campaign_manager
+20261222_025325 TABLE_NAME: job_segment_users
+20261222_025325 EXEC_SCOPE: PROD
+
+20261222_025325 ## Derived Variable Values:
+20261222_025325 STARTTIME: 025325
+20261222_025325 LOGDATE: 20261222_025325
+20261222_025325 JOB=job_segment_users
+
+20261222_025325 ###############################################################
+20261222_025325 ### RUNNING SEGMENT USERS SCRIPT
+20261222_025325 ###############################################################
+
+20261222_025325 ## Checking if script exists
+20261222_025325 Script File: /scripts/marketing/campaigns/job_segment_users/job_segment_users.sql
+20261222_025325 File exists...
+
+20261222_025325 ## Running script
+20261222_025325  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Invalid data format in source table.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261222_025334
+20261222_025334
+Execution Return Code: 4
+20261222_025334
+---------
+JOB ERROR
+---------
+Start Time: 025325, End Time: 025334

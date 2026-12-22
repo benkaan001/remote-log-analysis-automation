@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261222_142211
+----------------------
+20261222_142211 ## Passed Parameter Values:
+20261222_142211 DOMAIN: finance
+20261222_142211 SUB_DOMAIN: reporting
+20261222_142211 USER_NAME: finance_admin
+20261222_142211 TABLE_NAME: job_report_monthly
+20261222_142211 EXEC_SCOPE: PROD
+
+20261222_142211 ## Derived Variable Values:
+20261222_142211 STARTTIME: 142211
+20261222_142211 LOGDATE: 20261222_142211
+20261222_142211 JOB=job_report_monthly
+
+20261222_142211 ###############################################################
+20261222_142211 ### RUNNING REPORT MONTHLY SCRIPT
+20261222_142211 ###############################################################
+
+20261222_142211 ## Checking if script exists
+20261222_142211 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261222_142211 File exists...
+
+20261222_142211 ## Running script
+20261222_142211  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_142229
+20261222_142229
+Execution Return Code: 0
+20261222_142229
+-----------
+JOB SUCCESS
+-----------
+Start Time: 142211, End Time: 142229

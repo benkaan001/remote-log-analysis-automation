@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261222_171050
+----------------------
+20261222_171050 ## Passed Parameter Values:
+20261222_171050 DOMAIN: hr
+20261222_171050 SUB_DOMAIN: recruiting
+20261222_171050 USER_NAME: recruiter1
+20261222_171050 TABLE_NAME: job_offer_gen
+20261222_171050 EXEC_SCOPE: PROD
+
+20261222_171050 ## Derived Variable Values:
+20261222_171050 STARTTIME: 171050
+20261222_171050 LOGDATE: 20261222_171050
+20261222_171050 JOB=job_offer_gen
+
+20261222_171050 ###############################################################
+20261222_171050 ### RUNNING OFFER GEN SCRIPT
+20261222_171050 ###############################################################
+
+20261222_171050 ## Checking if script exists
+20261222_171050 Script File: /scripts/hr/recruiting/job_offer_gen/job_offer_gen.sql
+20261222_171050 File exists...
+
+20261222_171050 ## Running script
+20261222_171050  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Analysis completed with no issues.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_171141
+20261222_171141
+Execution Return Code: 0
+20261222_171141
+-----------
+JOB SUCCESS
+-----------
+Start Time: 171050, End Time: 171141

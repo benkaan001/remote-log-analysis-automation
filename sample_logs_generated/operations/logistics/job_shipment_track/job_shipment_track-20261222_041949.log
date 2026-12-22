@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261222_041949
+----------------------
+20261222_041949 ## Passed Parameter Values:
+20261222_041949 DOMAIN: operations
+20261222_041949 SUB_DOMAIN: logistics
+20261222_041949 USER_NAME: logistics_manager
+20261222_041949 TABLE_NAME: job_shipment_track
+20261222_041949 EXEC_SCOPE: PROD
+
+20261222_041949 ## Derived Variable Values:
+20261222_041949 STARTTIME: 041949
+20261222_041949 LOGDATE: 20261222_041949
+20261222_041949 JOB=job_shipment_track
+
+20261222_041949 ###############################################################
+20261222_041949 ### RUNNING SHIPMENT TRACK SCRIPT
+20261222_041949 ###############################################################
+
+20261222_041949 ## Checking if script exists
+20261222_041949 Script File: /scripts/operations/logistics/job_shipment_track/job_shipment_track.sql
+20261222_041949 File exists...
+
+20261222_041949 ## Running script
+20261222_041949  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Failed to connect to dependent data source.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261222_042033
+20261222_042033
+Execution Return Code: 4
+20261222_042033
+---------
+JOB ERROR
+---------
+Start Time: 041949, End Time: 042033

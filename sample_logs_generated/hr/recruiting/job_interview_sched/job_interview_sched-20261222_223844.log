@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261222_223844
+----------------------
+20261222_223844 ## Passed Parameter Values:
+20261222_223844 DOMAIN: hr
+20261222_223844 SUB_DOMAIN: recruiting
+20261222_223844 USER_NAME: recruiter1
+20261222_223844 TABLE_NAME: job_interview_sched
+20261222_223844 EXEC_SCOPE: PROD
+
+20261222_223844 ## Derived Variable Values:
+20261222_223844 STARTTIME: 223844
+20261222_223844 LOGDATE: 20261222_223844
+20261222_223844 JOB=job_interview_sched
+
+20261222_223844 ###############################################################
+20261222_223844 ### RUNNING INTERVIEW SCHED SCRIPT
+20261222_223844 ###############################################################
+
+20261222_223844 ## Checking if script exists
+20261222_223844 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261222_223844 File exists...
+
+20261222_223844 ## Running script
+20261222_223844  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261222_223932
+20261222_223932
+Execution Return Code: 0
+20261222_223932
+-----------
+JOB SUCCESS
+-----------
+Start Time: 223844, End Time: 223932
