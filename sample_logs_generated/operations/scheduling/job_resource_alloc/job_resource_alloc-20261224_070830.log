@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261224_070830
+----------------------
+20261224_070830 ## Passed Parameter Values:
+20261224_070830 DOMAIN: operations
+20261224_070830 SUB_DOMAIN: scheduling
+20261224_070830 USER_NAME: logistics_manager
+20261224_070830 TABLE_NAME: job_resource_alloc
+20261224_070830 EXEC_SCOPE: TEST
+
+20261224_070830 ## Derived Variable Values:
+20261224_070830 STARTTIME: 070830
+20261224_070830 LOGDATE: 20261224_070830
+20261224_070830 JOB=job_resource_alloc
+
+20261224_070830 ###############################################################
+20261224_070830 ### RUNNING RESOURCE ALLOC SCRIPT
+20261224_070830 ###############################################################
+
+20261224_070830 ## Checking if script exists
+20261224_070830 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261224_070830 File exists...
+
+20261224_070830 ## Running script
+20261224_070830  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Analysis completed with no issues.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261224_070923
+20261224_070923
+Execution Return Code: 0
+20261224_070923
+-----------
+JOB SUCCESS
+-----------
+Start Time: 070830, End Time: 070923

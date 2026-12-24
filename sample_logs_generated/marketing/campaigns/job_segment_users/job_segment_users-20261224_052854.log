@@ -1,0 +1,36 @@
+MARKETING CAMPAIGNS JOB LOG 20261224_052854
+----------------------
+20261224_052854 ## Passed Parameter Values:
+20261224_052854 DOMAIN: marketing
+20261224_052854 SUB_DOMAIN: campaigns
+20261224_052854 USER_NAME: campaign_manager
+20261224_052854 TABLE_NAME: job_segment_users
+20261224_052854 EXEC_SCOPE: PROD
+
+20261224_052854 ## Derived Variable Values:
+20261224_052854 STARTTIME: 052854
+20261224_052854 LOGDATE: 20261224_052854
+20261224_052854 JOB=job_segment_users
+
+20261224_052854 ###############################################################
+20261224_052854 ### RUNNING SEGMENT USERS SCRIPT
+20261224_052854 ###############################################################
+
+20261224_052854 ## Checking if script exists
+20261224_052854 Script File: /scripts/marketing/campaigns/job_segment_users/job_segment_users.sql
+20261224_052854 File exists...
+
+20261224_052854 ## Running script
+20261224_052854  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261224_052914
+20261224_052914
+Execution Return Code: 0
+20261224_052914
+-----------
+JOB SUCCESS
+-----------
+Start Time: 052854, End Time: 052914

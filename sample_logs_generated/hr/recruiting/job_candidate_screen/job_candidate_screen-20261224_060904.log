@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261224_060904
+----------------------
+20261224_060904 ## Passed Parameter Values:
+20261224_060904 DOMAIN: hr
+20261224_060904 SUB_DOMAIN: recruiting
+20261224_060904 USER_NAME: payroll_admin
+20261224_060904 TABLE_NAME: job_candidate_screen
+20261224_060904 EXEC_SCOPE: TEST
+
+20261224_060904 ## Derived Variable Values:
+20261224_060904 STARTTIME: 060904
+20261224_060904 LOGDATE: 20261224_060904
+20261224_060904 JOB=job_candidate_screen
+
+20261224_060904 ###############################################################
+20261224_060904 ### RUNNING CANDIDATE SCREEN SCRIPT
+20261224_060904 ###############################################################
+
+20261224_060904 ## Checking if script exists
+20261224_060904 Script File: /scripts/hr/recruiting/job_candidate_screen/job_candidate_screen.sql
+20261224_060904 File exists...
+
+20261224_060904 ## Running script
+20261224_060904  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261224_060935
+20261224_060935
+Execution Return Code: 0
+20261224_060935
+-----------
+JOB SUCCESS
+-----------
+Start Time: 060904, End Time: 060935

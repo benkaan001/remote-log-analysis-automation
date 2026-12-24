@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261224_222518
+----------------------
+20261224_222518 ## Passed Parameter Values:
+20261224_222518 DOMAIN: operations
+20261224_222518 SUB_DOMAIN: logistics
+20261224_222518 USER_NAME: ops_user1
+20261224_222518 TABLE_NAME: job_warehouse_mgmt
+20261224_222518 EXEC_SCOPE: PROD
+
+20261224_222518 ## Derived Variable Values:
+20261224_222518 STARTTIME: 222518
+20261224_222518 LOGDATE: 20261224_222518
+20261224_222518 JOB=job_warehouse_mgmt
+
+20261224_222518 ###############################################################
+20261224_222518 ### RUNNING WAREHOUSE MGMT SCRIPT
+20261224_222518 ###############################################################
+
+20261224_222518 ## Checking if script exists
+20261224_222518 Script File: /scripts/operations/logistics/job_warehouse_mgmt/job_warehouse_mgmt.sql
+20261224_222518 File exists...
+
+20261224_222518 ## Running script
+20261224_222518  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Logistics calculation failed: Missing tax rate for region.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261224_222541
+20261224_222541
+Execution Return Code: 4
+20261224_222541
+---------
+JOB ERROR
+---------
+Start Time: 222518, End Time: 222541

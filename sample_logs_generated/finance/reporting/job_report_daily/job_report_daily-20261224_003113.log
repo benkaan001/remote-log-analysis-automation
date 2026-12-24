@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261224_003113
+----------------------
+20261224_003113 ## Passed Parameter Values:
+20261224_003113 DOMAIN: finance
+20261224_003113 SUB_DOMAIN: reporting
+20261224_003113 USER_NAME: finance_user1
+20261224_003113 TABLE_NAME: job_report_daily
+20261224_003113 EXEC_SCOPE: TEST
+
+20261224_003113 ## Derived Variable Values:
+20261224_003113 STARTTIME: 003113
+20261224_003113 LOGDATE: 20261224_003113
+20261224_003113 JOB=job_report_daily
+
+20261224_003113 ###############################################################
+20261224_003113 ### RUNNING REPORT DAILY SCRIPT
+20261224_003113 ###############################################################
+
+20261224_003113 ## Checking if script exists
+20261224_003113 Script File: /scripts/finance/reporting/job_report_daily/job_report_daily.sql
+20261224_003113 File exists...
+
+20261224_003113 ## Running script
+20261224_003113  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Error: Non-critical data quality issue detected: Null values in optional fields.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261224_003152
+20261224_003152
+Execution Return Code: 1
+20261224_003152
+---------
+JOB ERROR
+---------
+Start Time: 003113, End Time: 003152

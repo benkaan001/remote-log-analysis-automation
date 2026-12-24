@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261224_001226
+----------------------
+20261224_001226 ## Passed Parameter Values:
+20261224_001226 DOMAIN: operations
+20261224_001226 SUB_DOMAIN: scheduling
+20261224_001226 USER_NAME: ops_user1
+20261224_001226 TABLE_NAME: job_maintenance_plan
+20261224_001226 EXEC_SCOPE: DEV
+
+20261224_001226 ## Derived Variable Values:
+20261224_001226 STARTTIME: 001226
+20261224_001226 LOGDATE: 20261224_001226
+20261224_001226 JOB=job_maintenance_plan
+
+20261224_001226 ###############################################################
+20261224_001226 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261224_001226 ###############################################################
+
+20261224_001226 ## Checking if script exists
+20261224_001226 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261224_001226 File exists...
+
+20261224_001226 ## Running script
+20261224_001226  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261224_001239
+20261224_001239
+Execution Return Code: 0
+20261224_001239
+-----------
+JOB SUCCESS
+-----------
+Start Time: 001226, End Time: 001239

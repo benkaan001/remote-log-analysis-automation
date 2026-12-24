@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261224_022105
+----------------------
+20261224_022105 ## Passed Parameter Values:
+20261224_022105 DOMAIN: finance
+20261224_022105 SUB_DOMAIN: billing
+20261224_022105 USER_NAME: accountant1
+20261224_022105 TABLE_NAME: job_invoice_gen
+20261224_022105 EXEC_SCOPE: UAT
+
+20261224_022105 ## Derived Variable Values:
+20261224_022105 STARTTIME: 022105
+20261224_022105 LOGDATE: 20261224_022105
+20261224_022105 JOB=job_invoice_gen
+
+20261224_022105 ###############################################################
+20261224_022105 ### RUNNING INVOICE GEN SCRIPT
+20261224_022105 ###############################################################
+
+20261224_022105 ## Checking if script exists
+20261224_022105 Script File: /scripts/finance/billing/job_invoice_gen/job_invoice_gen.sql
+20261224_022105 File exists...
+
+20261224_022105 ## Running script
+20261224_022105  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Payment processing error: Gateway timeout.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261224_022116
+20261224_022116
+Execution Return Code: 8
+20261224_022116
+---------
+JOB ERROR
+---------
+Start Time: 022105, End Time: 022116
