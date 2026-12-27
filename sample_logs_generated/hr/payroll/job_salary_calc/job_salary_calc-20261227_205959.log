@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261227_205959
+----------------------
+20261227_205959 ## Passed Parameter Values:
+20261227_205959 DOMAIN: hr
+20261227_205959 SUB_DOMAIN: payroll
+20261227_205959 USER_NAME: hr_user1
+20261227_205959 TABLE_NAME: job_salary_calc
+20261227_205959 EXEC_SCOPE: PROD
+
+20261227_205959 ## Derived Variable Values:
+20261227_205959 STARTTIME: 205959
+20261227_205959 LOGDATE: 20261227_205959
+20261227_205959 JOB=job_salary_calc
+
+20261227_205959 ###############################################################
+20261227_205959 ### RUNNING SALARY CALC SCRIPT
+20261227_205959 ###############################################################
+
+20261227_205959 ## Checking if script exists
+20261227_205959 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261227_205959 File exists...
+
+20261227_205959 ## Running script
+20261227_205959  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Non-critical data quality issue detected: Null values in optional fields.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261227_210048
+20261227_210048
+Execution Return Code: 1
+20261227_210048
+---------
+JOB ERROR
+---------
+Start Time: 205959, End Time: 210048

@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261227_140341
+----------------------
+20261227_140341 ## Passed Parameter Values:
+20261227_140341 DOMAIN: hr
+20261227_140341 SUB_DOMAIN: payroll
+20261227_140341 USER_NAME: hr_user1
+20261227_140341 TABLE_NAME: job_bonus_process
+20261227_140341 EXEC_SCOPE: DEV
+
+20261227_140341 ## Derived Variable Values:
+20261227_140341 STARTTIME: 140341
+20261227_140341 LOGDATE: 20261227_140341
+20261227_140341 JOB=job_bonus_process
+
+20261227_140341 ###############################################################
+20261227_140341 ### RUNNING BONUS PROCESS SCRIPT
+20261227_140341 ###############################################################
+
+20261227_140341 ## Checking if script exists
+20261227_140341 Script File: /scripts/hr/payroll/job_bonus_process/job_bonus_process.sql
+20261227_140341 File exists...
+
+20261227_140341 ## Running script
+20261227_140341  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Payroll report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261227_140412
+20261227_140412
+Execution Return Code: 2
+20261227_140412
+---------
+JOB ERROR
+---------
+Start Time: 140341, End Time: 140412

@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261227_010309
+----------------------
+20261227_010309 ## Passed Parameter Values:
+20261227_010309 DOMAIN: marketing
+20261227_010309 SUB_DOMAIN: analytics
+20261227_010309 USER_NAME: campaign_manager
+20261227_010309 TABLE_NAME: job_conversion_rate
+20261227_010309 EXEC_SCOPE: DEV
+
+20261227_010309 ## Derived Variable Values:
+20261227_010309 STARTTIME: 010309
+20261227_010309 LOGDATE: 20261227_010309
+20261227_010309 JOB=job_conversion_rate
+
+20261227_010309 ###############################################################
+20261227_010309 ### RUNNING CONVERSION RATE SCRIPT
+20261227_010309 ###############################################################
+
+20261227_010309 ## Checking if script exists
+20261227_010309 Script File: /scripts/marketing/analytics/job_conversion_rate/job_conversion_rate.sql
+20261227_010309 File exists...
+
+20261227_010309 ## Running script
+20261227_010309  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: ROI calculation failed: Revenue data unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261227_010402
+20261227_010402
+Execution Return Code: 4
+20261227_010402
+---------
+JOB ERROR
+---------
+Start Time: 010309, End Time: 010402

@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261227_220911
+----------------------
+20261227_220911 ## Passed Parameter Values:
+20261227_220911 DOMAIN: operations
+20261227_220911 SUB_DOMAIN: scheduling
+20261227_220911 USER_NAME: scheduler
+20261227_220911 TABLE_NAME: job_maintenance_plan
+20261227_220911 EXEC_SCOPE: DEV
+
+20261227_220911 ## Derived Variable Values:
+20261227_220911 STARTTIME: 220911
+20261227_220911 LOGDATE: 20261227_220911
+20261227_220911 JOB=job_maintenance_plan
+
+20261227_220911 ###############################################################
+20261227_220911 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261227_220911 ###############################################################
+
+20261227_220911 ## Checking if script exists
+20261227_220911 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261227_220911 File exists...
+
+20261227_220911 ## Running script
+20261227_220911  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261227_220940
+20261227_220940
+Execution Return Code: 0
+20261227_220940
+-----------
+JOB SUCCESS
+-----------
+Start Time: 220911, End Time: 220940

@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261227_135035
+----------------------
+20261227_135035 ## Passed Parameter Values:
+20261227_135035 DOMAIN: hr
+20261227_135035 SUB_DOMAIN: recruiting
+20261227_135035 USER_NAME: payroll_admin
+20261227_135035 TABLE_NAME: job_candidate_screen
+20261227_135035 EXEC_SCOPE: UAT
+
+20261227_135035 ## Derived Variable Values:
+20261227_135035 STARTTIME: 135035
+20261227_135035 LOGDATE: 20261227_135035
+20261227_135035 JOB=job_candidate_screen
+
+20261227_135035 ###############################################################
+20261227_135035 ### RUNNING CANDIDATE SCREEN SCRIPT
+20261227_135035 ###############################################################
+
+20261227_135035 ## Checking if script exists
+20261227_135035 Script File: /scripts/hr/recruiting/job_candidate_screen/job_candidate_screen.sql
+20261227_135035 File exists...
+
+20261227_135035 ## Running script
+20261227_135035  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Recruiting report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261227_135135
+20261227_135135
+Execution Return Code: 2
+20261227_135135
+---------
+JOB ERROR
+---------
+Start Time: 135035, End Time: 135135
