@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261229_103149
+----------------------
+20261229_103149 ## Passed Parameter Values:
+20261229_103149 DOMAIN: operations
+20261229_103149 SUB_DOMAIN: scheduling
+20261229_103149 USER_NAME: logistics_manager
+20261229_103149 TABLE_NAME: job_maintenance_plan
+20261229_103149 EXEC_SCOPE: PROD
+
+20261229_103149 ## Derived Variable Values:
+20261229_103149 STARTTIME: 103149
+20261229_103149 LOGDATE: 20261229_103149
+20261229_103149 JOB=job_maintenance_plan
+
+20261229_103149 ###############################################################
+20261229_103149 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261229_103149 ###############################################################
+
+20261229_103149 ## Checking if script exists
+20261229_103149 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261229_103149 File exists...
+
+20261229_103149 ## Running script
+20261229_103149  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Warning: Some metrics might be incomplete due to data latency.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261229_103237
+20261229_103237
+Execution Return Code: 1
+20261229_103237
+---------
+JOB ERROR
+---------
+Start Time: 103149, End Time: 103237

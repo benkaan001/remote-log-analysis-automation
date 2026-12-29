@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261229_134118
+----------------------
+20261229_134118 ## Passed Parameter Values:
+20261229_134118 DOMAIN: finance
+20261229_134118 SUB_DOMAIN: billing
+20261229_134118 USER_NAME: finance_user1
+20261229_134118 TABLE_NAME: job_payment_proc
+20261229_134118 EXEC_SCOPE: PROD
+
+20261229_134118 ## Derived Variable Values:
+20261229_134118 STARTTIME: 134118
+20261229_134118 LOGDATE: 20261229_134118
+20261229_134118 JOB=job_payment_proc
+
+20261229_134118 ###############################################################
+20261229_134118 ### RUNNING PAYMENT PROC SCRIPT
+20261229_134118 ###############################################################
+
+20261229_134118 ## Checking if script exists
+20261229_134118 Script File: /scripts/finance/billing/job_payment_proc/job_payment_proc.sql
+20261229_134118 File exists...
+
+20261229_134118 ## Running script
+20261229_134118  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Payment processing error: Gateway timeout.
+  *** Script execution failed.
+  *** RC (return code) = 8
+20261229_134131
+20261229_134131
+Execution Return Code: 8
+20261229_134131
+---------
+JOB ERROR
+---------
+Start Time: 134118, End Time: 134131

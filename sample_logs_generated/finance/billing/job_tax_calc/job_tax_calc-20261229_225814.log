@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261229_225814
+----------------------
+20261229_225814 ## Passed Parameter Values:
+20261229_225814 DOMAIN: finance
+20261229_225814 SUB_DOMAIN: billing
+20261229_225814 USER_NAME: accountant1
+20261229_225814 TABLE_NAME: job_tax_calc
+20261229_225814 EXEC_SCOPE: UAT
+
+20261229_225814 ## Derived Variable Values:
+20261229_225814 STARTTIME: 225814
+20261229_225814 LOGDATE: 20261229_225814
+20261229_225814 JOB=job_tax_calc
+
+20261229_225814 ###############################################################
+20261229_225814 ### RUNNING TAX CALC SCRIPT
+20261229_225814 ###############################################################
+
+20261229_225814 ## Checking if script exists
+20261229_225814 Script File: /scripts/finance/billing/job_tax_calc/job_tax_calc.sql
+20261229_225814 File exists...
+
+20261229_225814 ## Running script
+20261229_225814  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Report generated successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261229_225855
+20261229_225855
+Execution Return Code: 0
+20261229_225855
+-----------
+JOB SUCCESS
+-----------
+Start Time: 225814, End Time: 225855

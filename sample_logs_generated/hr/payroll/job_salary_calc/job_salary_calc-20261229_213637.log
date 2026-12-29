@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261229_213637
+----------------------
+20261229_213637 ## Passed Parameter Values:
+20261229_213637 DOMAIN: hr
+20261229_213637 SUB_DOMAIN: payroll
+20261229_213637 USER_NAME: recruiter1
+20261229_213637 TABLE_NAME: job_salary_calc
+20261229_213637 EXEC_SCOPE: UAT
+
+20261229_213637 ## Derived Variable Values:
+20261229_213637 STARTTIME: 213637
+20261229_213637 LOGDATE: 20261229_213637
+20261229_213637 JOB=job_salary_calc
+
+20261229_213637 ###############################################################
+20261229_213637 ### RUNNING SALARY CALC SCRIPT
+20261229_213637 ###############################################################
+
+20261229_213637 ## Checking if script exists
+20261229_213637 Script File: /scripts/hr/payroll/job_salary_calc/job_salary_calc.sql
+20261229_213637 File exists...
+
+20261229_213637 ## Running script
+20261229_213637  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Configuration warning: Using default settings due to missing config.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261229_213710
+20261229_213710
+Execution Return Code: 2
+20261229_213710
+---------
+JOB ERROR
+---------
+Start Time: 213637, End Time: 213710

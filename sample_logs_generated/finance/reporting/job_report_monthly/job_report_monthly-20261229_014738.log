@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261229_014738
+----------------------
+20261229_014738 ## Passed Parameter Values:
+20261229_014738 DOMAIN: finance
+20261229_014738 SUB_DOMAIN: reporting
+20261229_014738 USER_NAME: finance_admin
+20261229_014738 TABLE_NAME: job_report_monthly
+20261229_014738 EXEC_SCOPE: UAT
+
+20261229_014738 ## Derived Variable Values:
+20261229_014738 STARTTIME: 014738
+20261229_014738 LOGDATE: 20261229_014738
+20261229_014738 JOB=job_report_monthly
+
+20261229_014738 ###############################################################
+20261229_014738 ### RUNNING REPORT MONTHLY SCRIPT
+20261229_014738 ###############################################################
+
+20261229_014738 ## Checking if script exists
+20261229_014738 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261229_014738 File exists...
+
+20261229_014738 ## Running script
+20261229_014738  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Weekly report failed: Missing required metrics.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261229_014829
+20261229_014829
+Execution Return Code: 1
+20261229_014829
+---------
+JOB ERROR
+---------
+Start Time: 014738, End Time: 014829

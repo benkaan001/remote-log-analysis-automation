@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261229_083050
+----------------------
+20261229_083050 ## Passed Parameter Values:
+20261229_083050 DOMAIN: marketing
+20261229_083050 SUB_DOMAIN: analytics
+20261229_083050 USER_NAME: marketing_user1
+20261229_083050 TABLE_NAME: job_web_traffic
+20261229_083050 EXEC_SCOPE: DEV
+
+20261229_083050 ## Derived Variable Values:
+20261229_083050 STARTTIME: 083050
+20261229_083050 LOGDATE: 20261229_083050
+20261229_083050 JOB=job_web_traffic
+
+20261229_083050 ###############################################################
+20261229_083050 ### RUNNING WEB TRAFFIC SCRIPT
+20261229_083050 ###############################################################
+
+20261229_083050 ## Checking if script exists
+20261229_083050 Script File: /scripts/marketing/analytics/job_web_traffic/job_web_traffic.sql
+20261229_083050 File exists...
+
+20261229_083050 ## Running script
+20261229_083050  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261229_083104
+20261229_083104
+Execution Return Code: 0
+20261229_083104
+-----------
+JOB SUCCESS
+-----------
+Start Time: 083050, End Time: 083104

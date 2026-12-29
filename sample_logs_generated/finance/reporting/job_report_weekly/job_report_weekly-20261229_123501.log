@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261229_123501
+----------------------
+20261229_123501 ## Passed Parameter Values:
+20261229_123501 DOMAIN: finance
+20261229_123501 SUB_DOMAIN: reporting
+20261229_123501 USER_NAME: accountant1
+20261229_123501 TABLE_NAME: job_report_weekly
+20261229_123501 EXEC_SCOPE: DEV
+
+20261229_123501 ## Derived Variable Values:
+20261229_123501 STARTTIME: 123501
+20261229_123501 LOGDATE: 20261229_123501
+20261229_123501 JOB=job_report_weekly
+
+20261229_123501 ###############################################################
+20261229_123501 ### RUNNING REPORT WEEKLY SCRIPT
+20261229_123501 ###############################################################
+
+20261229_123501 ## Checking if script exists
+20261229_123501 Script File: /scripts/finance/reporting/job_report_weekly/job_report_weekly.sql
+20261229_123501 File exists...
+
+20261229_123501 ## Running script
+20261229_123501  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Report generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261229_123542
+20261229_123542
+Execution Return Code: 4
+20261229_123542
+---------
+JOB ERROR
+---------
+Start Time: 123501, End Time: 123542

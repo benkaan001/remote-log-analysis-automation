@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261229_211140
+----------------------
+20261229_211140 ## Passed Parameter Values:
+20261229_211140 DOMAIN: hr
+20261229_211140 SUB_DOMAIN: payroll
+20261229_211140 USER_NAME: hr_user1
+20261229_211140 TABLE_NAME: job_bonus_process
+20261229_211140 EXEC_SCOPE: UAT
+
+20261229_211140 ## Derived Variable Values:
+20261229_211140 STARTTIME: 211140
+20261229_211140 LOGDATE: 20261229_211140
+20261229_211140 JOB=job_bonus_process
+
+20261229_211140 ###############################################################
+20261229_211140 ### RUNNING BONUS PROCESS SCRIPT
+20261229_211140 ###############################################################
+
+20261229_211140 ## Checking if script exists
+20261229_211140 Script File: /scripts/hr/payroll/job_bonus_process/job_bonus_process.sql
+20261229_211140 File exists...
+
+20261229_211140 ## Running script
+20261229_211140  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Payroll aggregation error: Inconsistent daily data.
+  *** Script execution failed.
+  *** RC (return code) = 1
+20261229_211147
+20261229_211147
+Execution Return Code: 1
+20261229_211147
+---------
+JOB ERROR
+---------
+Start Time: 211140, End Time: 211147
