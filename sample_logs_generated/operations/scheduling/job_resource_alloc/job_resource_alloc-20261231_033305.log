@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261231_033305
+----------------------
+20261231_033305 ## Passed Parameter Values:
+20261231_033305 DOMAIN: operations
+20261231_033305 SUB_DOMAIN: scheduling
+20261231_033305 USER_NAME: scheduler
+20261231_033305 TABLE_NAME: job_resource_alloc
+20261231_033305 EXEC_SCOPE: UAT
+
+20261231_033305 ## Derived Variable Values:
+20261231_033305 STARTTIME: 033305
+20261231_033305 LOGDATE: 20261231_033305
+20261231_033305 JOB=job_resource_alloc
+
+20261231_033305 ###############################################################
+20261231_033305 ### RUNNING RESOURCE ALLOC SCRIPT
+20261231_033305 ###############################################################
+
+20261231_033305 ## Checking if script exists
+20261231_033305 Script File: /scripts/operations/scheduling/job_resource_alloc/job_resource_alloc.sql
+20261231_033305 File exists...
+
+20261231_033305 ## Running script
+20261231_033305  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** Error: Scheduling generation failed: Data source unavailable.
+  *** Script execution failed.
+  *** RC (return code) = 2
+20261231_033346
+20261231_033346
+Execution Return Code: 2
+20261231_033346
+---------
+JOB ERROR
+---------
+Start Time: 033305, End Time: 033346

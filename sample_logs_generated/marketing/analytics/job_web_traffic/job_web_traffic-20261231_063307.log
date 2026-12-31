@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261231_063307
+----------------------
+20261231_063307 ## Passed Parameter Values:
+20261231_063307 DOMAIN: marketing
+20261231_063307 SUB_DOMAIN: analytics
+20261231_063307 USER_NAME: analyst1
+20261231_063307 TABLE_NAME: job_web_traffic
+20261231_063307 EXEC_SCOPE: UAT
+
+20261231_063307 ## Derived Variable Values:
+20261231_063307 STARTTIME: 063307
+20261231_063307 LOGDATE: 20261231_063307
+20261231_063307 JOB=job_web_traffic
+
+20261231_063307 ###############################################################
+20261231_063307 ### RUNNING WEB TRAFFIC SCRIPT
+20261231_063307 ###############################################################
+
+20261231_063307 ## Checking if script exists
+20261231_063307 Script File: /scripts/marketing/analytics/job_web_traffic/job_web_traffic.sql
+20261231_063307 File exists...
+
+20261231_063307 ## Running script
+20261231_063307  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Error: Failed to connect to dependent data source.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261231_063349
+20261231_063349
+Execution Return Code: 4
+20261231_063349
+---------
+JOB ERROR
+---------
+Start Time: 063307, End Time: 063349

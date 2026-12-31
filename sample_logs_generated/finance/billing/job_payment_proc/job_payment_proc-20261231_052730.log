@@ -1,0 +1,36 @@
+FINANCE BILLING JOB LOG 20261231_052730
+----------------------
+20261231_052730 ## Passed Parameter Values:
+20261231_052730 DOMAIN: finance
+20261231_052730 SUB_DOMAIN: billing
+20261231_052730 USER_NAME: accountant1
+20261231_052730 TABLE_NAME: job_payment_proc
+20261231_052730 EXEC_SCOPE: UAT
+
+20261231_052730 ## Derived Variable Values:
+20261231_052730 STARTTIME: 052730
+20261231_052730 LOGDATE: 20261231_052730
+20261231_052730 JOB=job_payment_proc
+
+20261231_052730 ###############################################################
+20261231_052730 ### RUNNING PAYMENT PROC SCRIPT
+20261231_052730 ###############################################################
+
+20261231_052730 ## Checking if script exists
+20261231_052730 Script File: /scripts/finance/billing/job_payment_proc/job_payment_proc.sql
+20261231_052730 File exists...
+
+20261231_052730 ## Running script
+20261231_052730  *** Logon successfully completed.
+  *** Total elapsed time was 3 seconds.
+  *** Analysis completed with no issues.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_052804
+20261231_052804
+Execution Return Code: 0
+20261231_052804
+-----------
+JOB SUCCESS
+-----------
+Start Time: 052730, End Time: 052804

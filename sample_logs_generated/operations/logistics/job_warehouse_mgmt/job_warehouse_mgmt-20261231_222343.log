@@ -1,0 +1,36 @@
+OPERATIONS LOGISTICS JOB LOG 20261231_222343
+----------------------
+20261231_222343 ## Passed Parameter Values:
+20261231_222343 DOMAIN: operations
+20261231_222343 SUB_DOMAIN: logistics
+20261231_222343 USER_NAME: logistics_manager
+20261231_222343 TABLE_NAME: job_warehouse_mgmt
+20261231_222343 EXEC_SCOPE: UAT
+
+20261231_222343 ## Derived Variable Values:
+20261231_222343 STARTTIME: 222343
+20261231_222343 LOGDATE: 20261231_222343
+20261231_222343 JOB=job_warehouse_mgmt
+
+20261231_222343 ###############################################################
+20261231_222343 ### RUNNING WAREHOUSE MGMT SCRIPT
+20261231_222343 ###############################################################
+
+20261231_222343 ## Checking if script exists
+20261231_222343 Script File: /scripts/operations/logistics/job_warehouse_mgmt/job_warehouse_mgmt.sql
+20261231_222343 File exists...
+
+20261231_222343 ## Running script
+20261231_222343  *** Logon successfully completed.
+  *** Total elapsed time was 2 seconds.
+  *** All data processed without errors.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_222427
+20261231_222427
+Execution Return Code: 0
+20261231_222427
+-----------
+JOB SUCCESS
+-----------
+Start Time: 222343, End Time: 222427

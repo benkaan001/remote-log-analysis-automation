@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261231_032210
+----------------------
+20261231_032210 ## Passed Parameter Values:
+20261231_032210 DOMAIN: finance
+20261231_032210 SUB_DOMAIN: reporting
+20261231_032210 USER_NAME: finance_admin
+20261231_032210 TABLE_NAME: job_report_monthly
+20261231_032210 EXEC_SCOPE: DEV
+
+20261231_032210 ## Derived Variable Values:
+20261231_032210 STARTTIME: 032210
+20261231_032210 LOGDATE: 20261231_032210
+20261231_032210 JOB=job_report_monthly
+
+20261231_032210 ###############################################################
+20261231_032210 ### RUNNING REPORT MONTHLY SCRIPT
+20261231_032210 ###############################################################
+
+20261231_032210 ## Checking if script exists
+20261231_032210 Script File: /scripts/finance/reporting/job_report_monthly/job_report_monthly.sql
+20261231_032210 File exists...
+
+20261231_032210 ## Running script
+20261231_032210  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Memory allocation error during data processing.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261231_032254
+20261231_032254
+Execution Return Code: 4
+20261231_032254
+---------
+JOB ERROR
+---------
+Start Time: 032210, End Time: 032254

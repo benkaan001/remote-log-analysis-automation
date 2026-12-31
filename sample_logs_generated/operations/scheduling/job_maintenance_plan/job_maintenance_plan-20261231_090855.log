@@ -1,0 +1,36 @@
+OPERATIONS SCHEDULING JOB LOG 20261231_090855
+----------------------
+20261231_090855 ## Passed Parameter Values:
+20261231_090855 DOMAIN: operations
+20261231_090855 SUB_DOMAIN: scheduling
+20261231_090855 USER_NAME: ops_user1
+20261231_090855 TABLE_NAME: job_maintenance_plan
+20261231_090855 EXEC_SCOPE: DEV
+
+20261231_090855 ## Derived Variable Values:
+20261231_090855 STARTTIME: 090855
+20261231_090855 LOGDATE: 20261231_090855
+20261231_090855 JOB=job_maintenance_plan
+
+20261231_090855 ###############################################################
+20261231_090855 ### RUNNING MAINTENANCE PLAN SCRIPT
+20261231_090855 ###############################################################
+
+20261231_090855 ## Checking if script exists
+20261231_090855 Script File: /scripts/operations/scheduling/job_maintenance_plan/job_maintenance_plan.sql
+20261231_090855 File exists...
+
+20261231_090855 ## Running script
+20261231_090855  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Script executed successfully.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_090953
+20261231_090953
+Execution Return Code: 0
+20261231_090953
+-----------
+JOB SUCCESS
+-----------
+Start Time: 090855, End Time: 090953

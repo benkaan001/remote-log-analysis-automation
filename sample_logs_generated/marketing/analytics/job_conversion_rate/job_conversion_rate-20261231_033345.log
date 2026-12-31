@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261231_033345
+----------------------
+20261231_033345 ## Passed Parameter Values:
+20261231_033345 DOMAIN: marketing
+20261231_033345 SUB_DOMAIN: analytics
+20261231_033345 USER_NAME: marketing_user1
+20261231_033345 TABLE_NAME: job_conversion_rate
+20261231_033345 EXEC_SCOPE: TEST
+
+20261231_033345 ## Derived Variable Values:
+20261231_033345 STARTTIME: 033345
+20261231_033345 LOGDATE: 20261231_033345
+20261231_033345 JOB=job_conversion_rate
+
+20261231_033345 ###############################################################
+20261231_033345 ### RUNNING CONVERSION RATE SCRIPT
+20261231_033345 ###############################################################
+
+20261231_033345 ## Checking if script exists
+20261231_033345 Script File: /scripts/marketing/analytics/job_conversion_rate/job_conversion_rate.sql
+20261231_033345 File exists...
+
+20261231_033345 ## Running script
+20261231_033345  *** Logon successfully completed.
+  *** Total elapsed time was 4 seconds.
+  *** Error: Division by zero encountered in calculation.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261231_033433
+20261231_033433
+Execution Return Code: 4
+20261231_033433
+---------
+JOB ERROR
+---------
+Start Time: 033345, End Time: 033433

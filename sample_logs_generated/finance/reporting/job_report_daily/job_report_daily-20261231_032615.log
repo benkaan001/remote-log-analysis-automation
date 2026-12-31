@@ -1,0 +1,36 @@
+FINANCE REPORTING JOB LOG 20261231_032615
+----------------------
+20261231_032615 ## Passed Parameter Values:
+20261231_032615 DOMAIN: finance
+20261231_032615 SUB_DOMAIN: reporting
+20261231_032615 USER_NAME: accountant1
+20261231_032615 TABLE_NAME: job_report_daily
+20261231_032615 EXEC_SCOPE: PROD
+
+20261231_032615 ## Derived Variable Values:
+20261231_032615 STARTTIME: 032615
+20261231_032615 LOGDATE: 20261231_032615
+20261231_032615 JOB=job_report_daily
+
+20261231_032615 ###############################################################
+20261231_032615 ### RUNNING REPORT DAILY SCRIPT
+20261231_032615 ###############################################################
+
+20261231_032615 ## Checking if script exists
+20261231_032615 Script File: /scripts/finance/reporting/job_report_daily/job_report_daily.sql
+20261231_032615 File exists...
+
+20261231_032615 ## Running script
+20261231_032615  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_032704
+20261231_032704
+Execution Return Code: 0
+20261231_032704
+-----------
+JOB SUCCESS
+-----------
+Start Time: 032615, End Time: 032704

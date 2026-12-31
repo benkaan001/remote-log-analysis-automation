@@ -1,0 +1,36 @@
+MARKETING ANALYTICS JOB LOG 20261231_060942
+----------------------
+20261231_060942 ## Passed Parameter Values:
+20261231_060942 DOMAIN: marketing
+20261231_060942 SUB_DOMAIN: analytics
+20261231_060942 USER_NAME: campaign_manager
+20261231_060942 TABLE_NAME: job_roi_report
+20261231_060942 EXEC_SCOPE: DEV
+
+20261231_060942 ## Derived Variable Values:
+20261231_060942 STARTTIME: 060942
+20261231_060942 LOGDATE: 20261231_060942
+20261231_060942 JOB=job_roi_report
+
+20261231_060942 ###############################################################
+20261231_060942 ### RUNNING ROI REPORT SCRIPT
+20261231_060942 ###############################################################
+
+20261231_060942 ## Checking if script exists
+20261231_060942 Script File: /scripts/marketing/analytics/job_roi_report/job_roi_report.sql
+20261231_060942 File exists...
+
+20261231_060942 ## Running script
+20261231_060942  *** Logon successfully completed.
+  *** Total elapsed time was 5 seconds.
+  *** Error: Conversion calculation error: Missing funnel stage data.
+  *** Script execution failed.
+  *** RC (return code) = 4
+20261231_061029
+20261231_061029
+Execution Return Code: 4
+20261231_061029
+---------
+JOB ERROR
+---------
+Start Time: 060942, End Time: 061029

@@ -1,0 +1,36 @@
+HR RECRUITING JOB LOG 20261231_070511
+----------------------
+20261231_070511 ## Passed Parameter Values:
+20261231_070511 DOMAIN: hr
+20261231_070511 SUB_DOMAIN: recruiting
+20261231_070511 USER_NAME: payroll_admin
+20261231_070511 TABLE_NAME: job_interview_sched
+20261231_070511 EXEC_SCOPE: DEV
+
+20261231_070511 ## Derived Variable Values:
+20261231_070511 STARTTIME: 070511
+20261231_070511 LOGDATE: 20261231_070511
+20261231_070511 JOB=job_interview_sched
+
+20261231_070511 ###############################################################
+20261231_070511 ### RUNNING INTERVIEW SCHED SCRIPT
+20261231_070511 ###############################################################
+
+20261231_070511 ## Checking if script exists
+20261231_070511 Script File: /scripts/hr/recruiting/job_interview_sched/job_interview_sched.sql
+20261231_070511 File exists...
+
+20261231_070511 ## Running script
+20261231_070511  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_070551
+20261231_070551
+Execution Return Code: 0
+20261231_070551
+-----------
+JOB SUCCESS
+-----------
+Start Time: 070511, End Time: 070551

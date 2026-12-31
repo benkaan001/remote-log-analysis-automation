@@ -1,0 +1,36 @@
+HR PAYROLL JOB LOG 20261231_002026
+----------------------
+20261231_002026 ## Passed Parameter Values:
+20261231_002026 DOMAIN: hr
+20261231_002026 SUB_DOMAIN: payroll
+20261231_002026 USER_NAME: hr_user1
+20261231_002026 TABLE_NAME: job_bonus_process
+20261231_002026 EXEC_SCOPE: DEV
+
+20261231_002026 ## Derived Variable Values:
+20261231_002026 STARTTIME: 002026
+20261231_002026 LOGDATE: 20261231_002026
+20261231_002026 JOB=job_bonus_process
+
+20261231_002026 ###############################################################
+20261231_002026 ### RUNNING BONUS PROCESS SCRIPT
+20261231_002026 ###############################################################
+
+20261231_002026 ## Checking if script exists
+20261231_002026 Script File: /scripts/hr/payroll/job_bonus_process/job_bonus_process.sql
+20261231_002026 File exists...
+
+20261231_002026 ## Running script
+20261231_002026  *** Logon successfully completed.
+  *** Total elapsed time was 1 second.
+  *** Data extraction and transformation successful.
+  *** Script execution successful.
+  *** RC (return code) = 0
+20261231_002046
+20261231_002046
+Execution Return Code: 0
+20261231_002046
+-----------
+JOB SUCCESS
+-----------
+Start Time: 002026, End Time: 002046
